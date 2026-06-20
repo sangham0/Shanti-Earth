@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# --- Shanti Earth: keep internal / private / scraped material out of this public repo ---
+# Internal planning docs (contain personal details, pricing notes, asset TODOs)
+/docs/
+# Copy drafts and scraped source notes
+/content/
+# Raw scraped originals from the website + Instagram (kept locally only)
+/assets/
+# Full-page screenshots of the live source site
+/screenshots/
+# Dev + scraping scripts (not needed to build the site)
+/scripts/
+# Local agent / tooling config
+/.claude/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+# Stray internal note that was copied into public/
+public/images/CURATION_NOTES.md

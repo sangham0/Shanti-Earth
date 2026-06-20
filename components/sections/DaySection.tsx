@@ -1,0 +1,132 @@
+import Image from "next/image";
+import Reveal from "@/components/Reveal";
+import { Sun, Moon, Coffee, Laptop, Sprout, Wind, Utensils, Mountain } from "lucide-react";
+
+const moments = [
+  {
+    icon: Mountain,
+    time: "Before light",
+    title: "Silence",
+    body: "The valley is still in mist. The forest is not yet fully awake. For those who rise early, there is a terrace, a shawl, and the sound of the hills beginning the day.",
+  },
+  {
+    icon: Sun,
+    time: "6:30",
+    title: "Morning practice",
+    body: "Yoga, pranayama, and meditation with Michael. Classical foundations, gently held. No performance. No playlist. No need to be good at anything.",
+  },
+  {
+    icon: Coffee,
+    time: "8:00",
+    title: "Breakfast",
+    body: "South Indian vegetarian food from the Shanti Earth kitchen. Warm, simple, seasonal, made with what the farm and the local market provide.",
+  },
+  {
+    icon: Laptop,
+    time: "9:00 to 1:00",
+    title: "Your time",
+    body: "Work, write, read, call home, rest, walk, or simply be quiet. WiFi is available. There is no co-working hall. You find your place: a room with a view, a shaded corner, a bench under trees.",
+  },
+  {
+    icon: Sprout,
+    time: "Afternoon",
+    title: "The land",
+    body: "Farming, foraging, composting, planting, mushroom work, building, cooking, carrying, learning. You take part in what is actually happening that day. Real participation, never a performance of it.",
+  },
+  {
+    icon: Wind,
+    time: "5:30",
+    title: "Evening practice",
+    body: "Meditation, breathwork, contemplative movement, or quiet sitting. The day turns inward.",
+  },
+  {
+    icon: Utensils,
+    time: "7:30",
+    title: "Dinner",
+    body: "Light, warm, and made with care.",
+  },
+  {
+    icon: Moon,
+    time: "After dark",
+    title: "The hills go quiet",
+    body: "The cottage lights glow. The forest thickens around the edges. Stars appear when the mist allows. This is often when the conversations that matter begin.",
+  },
+];
+
+export default function DaySection() {
+  return (
+    <section id="day" className="bg-se-bg-alt py-24 md:py-32 scroll-mt-20">
+      <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-20">
+        <Reveal>
+          <div className="mb-16 lg:mb-20">
+            <p className="text-[0.65rem] font-body font-medium uppercase tracking-[0.22em] text-se-muted mb-4">
+              The rhythm
+            </p>
+            <h2 className="font-display font-semibold text-[2.4rem] sm:text-[3.2rem] leading-[1.05] text-se-text">
+              A day here.
+            </h2>
+            <p className="font-display italic text-se-muted text-xl mt-3">
+              Not a timetable. A shape.
+            </p>
+          </div>
+        </Reveal>
+
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
+          {/* Image with quote */}
+          <Reveal className="lg:sticky lg:top-24 lg:self-start">
+            <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
+              <Image
+                src="/images/mood-sunrise-farm.jpg"
+                alt="The sun rises above a sea of cloud, banana palms in the foreground at Shanti Earth"
+                fill
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-se-dark/70 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8 right-8">
+                <p className="font-display italic text-white text-2xl lg:text-[1.7rem] leading-snug">
+                  The slow unhurried rhythm, and the silence you can actually
+                  hear.
+                </p>
+                <p className="font-body uppercase tracking-[0.18em] text-white/55 text-[0.65rem] mt-4">
+                  A guest
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          {/* Timeline */}
+          <div>
+            {moments.map((m, i) => {
+              const Icon = m.icon;
+              return (
+                <Reveal key={m.time} delay={i * 0.04}>
+                  <div className="flex gap-5 pb-7 relative">
+                    {i < moments.length - 1 && (
+                      <div className="absolute left-[18px] top-10 bottom-0 w-px bg-se-border" />
+                    )}
+                    <div className="flex-none mt-1 w-9 h-9 rounded-full border border-se-border bg-se-card flex items-center justify-center z-10">
+                      <Icon size={15} className="text-se-accent" strokeWidth={1.5} />
+                    </div>
+                    <div>
+                      <div className="flex items-baseline gap-3 mb-1 flex-wrap">
+                        <span className="font-body text-[0.7rem] font-medium uppercase tracking-wider text-se-muted">
+                          {m.time}
+                        </span>
+                        <span className="font-display font-semibold text-lg text-se-text">
+                          {m.title}
+                        </span>
+                      </div>
+                      <p className="font-body font-light text-se-muted text-[0.94rem] leading-[1.7]">
+                        {m.body}
+                      </p>
+                    </div>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

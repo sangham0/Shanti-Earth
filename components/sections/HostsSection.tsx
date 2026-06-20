@@ -1,0 +1,136 @@
+import Image from "next/image";
+import Reveal from "@/components/Reveal";
+
+const guides = [
+  {
+    name: "Michael",
+    note: "Swami Ramarishi",
+    role: "Yoga · Pranayama · Meditation · Counselling",
+    image: "/images/michael-meditation.png",
+    objectPos: "object-top",
+    alt: "Michael seated in meditation by the windows of the yoga hall",
+    bio: "Michael came to this work from South Africa, by way of psychology, long practice, and a good deal of time spent in silence. He has held space for others for more than twelve years, much of it trained in India, in retreat and in study. Here he leads the morning yoga and pranayama, the evening meditation, and quiet one-to-one conversations for those who want them. He is steady company for anyone moving through a tender stretch of life, and clear that his job is not to hand over answers, only to help you ask better questions.",
+  },
+  {
+    name: "Nikhita Leela",
+    note: "",
+    role: "Kitchen · Nourishment · Hospitality",
+    image: "/images/host-nikhita.jpg",
+    objectPos: "object-center",
+    alt: "Nikhita seated at a wooden table in the dining space",
+    bio: "Nikhita is a chef and caterer by trade, and one of the people who keeps daily life here running. She has a real love of feeding people well. In her hands the kitchen becomes somewhere you want to linger, and the food carries the flavour of the place it came from. If you want to learn your way around a pot, she is glad of the company.",
+  },
+  {
+    name: "Rani Akka",
+    note: "",
+    role: "Traditional South Indian Cooking",
+    image: "/images/host-rani-akka.jpg",
+    objectPos: "object-center",
+    alt: "Rani Akka in the kitchen, wearing a bright saree",
+    bio: "Akka means elder sister. Rani Akka has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking did not come from any school. It came from a lifetime of doing it, with local ingredients and the old methods, and it shows. Her dosai and idli have quietly become the stuff of legend. Spend an afternoon in the kitchen with her and you will leave knowing something you cannot quite put into words.",
+  },
+];
+
+export default function HostsSection() {
+  return (
+    <section id="hosts" className="bg-se-bg-alt py-24 md:py-32 scroll-mt-20">
+      <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-20">
+        <Reveal>
+          <div className="mb-16 max-w-2xl">
+            <p className="text-[0.65rem] font-body font-medium uppercase tracking-[0.22em] text-se-muted mb-4">
+              The people
+            </p>
+            <h2 className="font-display font-semibold text-[2.4rem] sm:text-[3rem] leading-[1.08] text-se-text mb-6">
+              The people who hold this place.
+            </h2>
+            <p className="font-body font-light text-se-muted text-[1.02rem] leading-[1.85]">
+              Places matter, but they are also shaped by the people who care for
+              them. The forests, paths, cottages, gardens, and kitchens of Shanti
+              Earth exist because a small group keep showing up, day after day,
+              year after year. You are not arriving at a retreat run by a
+              company. You are arriving in a living community.
+            </p>
+          </div>
+        </Reveal>
+
+        {/* Vinay feature */}
+        <Reveal>
+          <div className="grid lg:grid-cols-[0.8fr_1fr] gap-10 lg:gap-16 items-center mb-20 pb-20 border-b border-se-border">
+            <div className="relative aspect-[4/5] rounded-sm overflow-hidden max-w-sm">
+              <Image
+                src="/images/host-vinay-portrait.jpg"
+                alt="Vinay smiling on the terrace, the forest behind him"
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+
+            <div>
+              <h3 className="font-display font-semibold text-[2rem] text-se-text leading-tight">
+                Vinay Parade
+              </h3>
+              <p className="text-[0.68rem] font-body font-medium uppercase tracking-[0.18em] text-se-accent mb-6">
+                Founder · Land Steward · Host
+              </p>
+              <div className="space-y-4 font-body font-light text-se-muted text-[0.98rem] leading-[1.8]">
+                <p className="font-display italic text-xl text-se-text leading-snug">
+                  Long before Shanti Earth was a place others could visit, it was
+                  a question Vinay kept asking himself: how do we live in a way
+                  that nourishes both people and the Earth?
+                </p>
+                <p>
+                  His path ran through engineering, photography, farming,
+                  ecological restoration, and years of patient experiment with
+                  myco-permaculture. Nearly everything guests meet today exists
+                  because of that question and the work that followed it.
+                </p>
+                <p>
+                  The trees that now give shade were planted when there was
+                  little shade to be found. The pathways were once overgrown. The
+                  soil itself tells a different story than it did a decade ago.
+                </p>
+                <p>
+                  He remains both steward and student of the land. People who
+                  spend time with him tend to leave with the quiet sense that
+                  another way of living might actually be possible.
+                </p>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+
+        {/* Guides */}
+        <div className="grid md:grid-cols-3 gap-8 lg:gap-10">
+          {guides.map((g, i) => (
+            <Reveal key={g.name} delay={i * 0.1}>
+              <article>
+                <div className="relative aspect-[3/4] rounded-sm overflow-hidden mb-5 bg-se-bg">
+                  <Image
+                    src={g.image}
+                    alt={g.alt}
+                    fill
+                    className={`object-cover ${g.objectPos}`}
+                  />
+                </div>
+                <h3 className="font-display font-semibold text-xl text-se-text leading-tight">
+                  {g.name}
+                </h3>
+                {g.note && (
+                  <p className="font-display italic text-se-muted text-base mb-0.5">
+                    {g.note}
+                  </p>
+                )}
+                <p className="text-[0.65rem] font-body font-medium uppercase tracking-[0.16em] text-se-accent mb-3 mt-1">
+                  {g.role}
+                </p>
+                <p className="font-body font-light text-se-muted text-[0.9rem] leading-[1.75]">
+                  {g.bio}
+                </p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
