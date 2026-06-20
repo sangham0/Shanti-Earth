@@ -6,9 +6,9 @@ const guides = [
     name: "Michael",
     note: "Swami Ramarishi",
     role: "Yoga · Pranayama · Meditation · Counselling",
-    image: "/images/michael-meditation.png",
-    objectPos: "object-top",
-    alt: "Michael seated in meditation by the windows of the yoga hall",
+    image: "/images/michael-portrait.jpg",
+    objectPos: "object-[50%_22%]",
+    alt: "Michael seated in meditation by the arched windows of the hall",
     bio: "Michael came to this work from South Africa, by way of psychology, long practice, and a good deal of time spent in silence. He has held space for others for more than twelve years, much of it trained in India, in retreat and in study. Here he leads the morning yoga and pranayama, the evening meditation, and quiet one-to-one conversations for those who want them. He is steady company for anyone moving through a tender stretch of life, and clear that his job is not to hand over answers, only to help you ask better questions.",
   },
   {
@@ -27,7 +27,7 @@ const guides = [
     image: "/images/host-rani-akka.jpg",
     objectPos: "object-center",
     alt: "Rani Akka in the kitchen, wearing a bright saree",
-    bio: "Akka means elder sister. Rani Akka has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking did not come from any school. It came from a lifetime of doing it, with local ingredients and the old methods, and it shows. Her dosai and idli have quietly become the stuff of legend. Spend an afternoon in the kitchen with her and you will leave knowing something you cannot quite put into words.",
+    bio: "Akka means elder sister. Rani Akka has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking did not come from any school. It came from a lifetime of doing it, with local ingredients and the old methods, and it shows. Her dosai and idli are quietly something to look forward to. Spend an afternoon in the kitchen with her and you will leave knowing something you cannot quite put into words.",
   },
 ];
 
@@ -90,9 +90,10 @@ export default function HostsSection() {
                   soil itself tells a different story than it did a decade ago.
                 </p>
                 <p>
-                  He remains both steward and student of the land. People who
-                  spend time with him tend to leave with the quiet sense that
-                  another way of living might actually be possible.
+                  He remains both steward and student of the land, as ready to
+                  talk fungi at dawn as to sit quietly at dusk. People who spend
+                  time with him tend to leave thinking a little differently about
+                  how a life might be arranged.
                 </p>
               </div>
             </div>
@@ -130,6 +131,38 @@ export default function HostsSection() {
             </Reveal>
           ))}
         </div>
+
+        {/* The wider life — a household, not a staff */}
+        <Reveal delay={0.1}>
+          <div className="mt-20 pt-16 border-t border-se-border grid lg:grid-cols-[1fr_1.2fr] gap-10 lg:gap-14 items-center">
+            <div>
+              <p className="text-[0.65rem] font-body font-medium uppercase tracking-[0.22em] text-se-muted mb-4">
+                And everyone else
+              </p>
+              <h3 className="font-display font-semibold text-[1.9rem] sm:text-[2.3rem] leading-[1.1] text-se-text mb-5">
+                A household, <em>not a staff.</em>
+              </h3>
+              <p className="font-body font-light text-se-muted text-[1rem] leading-[1.8]">
+                Beyond the few who hold the place are the people who pass through
+                and stay a while: long-term guests, friends, the occasional
+                volunteer. Evenings tend to gather of their own accord, around
+                shared food and unhurried talk. And the animals, it must be said,
+                consider the whole hillside theirs.
+              </p>
+            </div>
+            <div className="grid grid-cols-3 grid-rows-2 gap-3 h-[280px] sm:h-[320px]">
+              <div className="relative col-span-2 row-span-2 rounded-sm overflow-hidden">
+                <Image src="/images/life-gathering.jpg" alt="People gathered together in the evening" fill className="object-cover" style={{ objectPosition: "35% 50%" }} />
+              </div>
+              <div className="relative rounded-sm overflow-hidden">
+                <Image src="/images/life-hike.jpg" alt="Walking the hills together" fill className="object-cover" />
+              </div>
+              <div className="relative rounded-sm overflow-hidden">
+                <Image src="/images/life-cats.jpg" alt="The farm cats, entirely at home" fill className="object-cover" />
+              </div>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

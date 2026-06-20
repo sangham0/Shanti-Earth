@@ -3,47 +3,51 @@ import Reveal from "@/components/Reveal";
 const items = [
   {
     label: "Where",
-    body: "Outside Nellivarai near Kodaikanal, Tamil Nadu, in the Western Ghats. The land sits close to protected forest and living jungle: mist, rain, birds, animals, and old mountain ecology.",
+    body: "Outside Nellivarai near Kodaikanal, Tamil Nadu, in the Western Ghats. The land sits close to protected forest on all sides, in country that is still genuinely wild.",
   },
   {
     label: "Getting here",
-    body: "We can help organise transport from Kodaikanal, nearby railway stations, or major airports. Write with your dates and we will guide you to the simplest route. The cottages are a short walk from the nearest road.",
+    body: "We help arrange transport by local means from any major airport, railway station, or from Kodaikanal itself. The last stretch is a simple fifteen-minute walk in from where the road ends, so pack light, ideally a backpack you can carry easily.",
+  },
+  {
+    label: "Arrive before dark",
+    body: "Plan to reach us before five in the afternoon. This is a reserved-forest area, the light goes quickly, and arriving in daylight makes the walk in a pleasure rather than a puzzle.",
   },
   {
     label: "Length of stay",
-    body: "Two weeks or more is preferred. A longer stay gives the rhythm time to work on you. Shorter stays may be possible depending on availability.",
+    body: "Two weeks or more is preferred, long enough for the rhythm to do its quiet work. Longer is often better. Shorter stays may be possible depending on availability.",
   },
   {
     label: "Accommodation",
-    body: "Three small cottages: Shanthi, Sujata, and Sakshi, each with an ensuite bathroom and two beds. Sujata and Shanthi are larger, with their own kitchens. Tent camping is also possible. Capacity reaches around 20, though it is usually kept more intimate.",
+    body: "Two earth-built houses with their own kitchens, Shanti and Sujata, three garden cottages with ensuite bathrooms, and a few thatched tents. Capacity reaches around twenty, though it is usually kept smaller.",
   },
   {
     label: "Food",
-    body: "Three vegetarian South Indian meals a day. Simple, warm, local, and cooked with care. Share any dietary needs in advance and we will tell you honestly what can be done.",
+    body: "Three vegetarian South Indian meals a day, village-style and seasonal, shared at the communal table. Tea and coffee on the house at breakfast. Tell us of any dietary needs in advance and we will be honest about what we can do.",
+  },
+  {
+    label: "Water & power",
+    body: "Clean mountain stream water, good to drink, with filters in each house. Solar-leaning power, so we go gently with both.",
   },
   {
     label: "What is included",
-    body: "Morning and evening practice, three daily meals, WiFi, the run of the land and its rhythm, taking part in farm and kitchen work where it suits you, and a guided walk with Vinay or Michael into the surrounding wilderness.",
+    body: "Morning and evening practice, three daily meals, WiFi, the run of the land and a share in its work, and a guided walk into the surrounding wilderness.",
   },
   {
     label: "What is extra",
-    body: "Individual counselling with Michael. Brown's gas sessions with Vinay. Farm products such as Lion's Mane capsules, calendula oil, neem capsules, local jams, and pickles.",
+    body: "Counselling with Michael, Brown's gas sessions with Vinay, cooking your own in the houses, and farm products to take home: mushroom capsules, calendula salve, neem capsules, jams, podis, and pickles.",
   },
   {
     label: "Pricing",
-    body: "By enquiry. Rates depend on accommodation, length of stay, season, level of participation, and what is being arranged.",
+    body: "By enquiry. Rates depend on the cottage or house, length of stay, season, and how you would like to take part.",
   },
   {
-    label: "Season",
-    body: "Open year-round. Shanti Earth sits in its own gentle microclimate, cooler than the plains, with days that can move through sun, cloud, mist, and rain in a few hours.",
-  },
-  {
-    label: "Children and pets",
-    body: "Children may be welcome, with a conversation first. Pets the same. This is a real wilderness-edge environment, so a little clarity beforehand helps everyone.",
+    label: "A quiet home",
+    body: "No alcohol, drugs, or loud music. The hush after dark is part of what makes the place what it is. Children and pets may be possible with a conversation first.",
   },
   {
     label: "Mobility",
-    body: "The land is physically demanding: slopes, steps, uneven paths, a short walk from the road. Some mobility-impaired guests have stayed before. It depends on the person and the season. Ask, and we will be honest.",
+    body: "The land is physically demanding: slopes, steps, uneven paths, and the walk in. Some guests with limited mobility have stayed before. It depends on the person and the season. Ask, and we will be honest.",
   },
 ];
 

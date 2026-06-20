@@ -8,12 +8,12 @@ export default function InvitationSection() {
         {/* Image */}
         <div className="relative h-72 lg:h-auto lg:min-h-[760px]">
           <Image
-            src="/images/mood-moonlit-cottage.jpg"
-            alt="A cottage glowing under a full moon, deep in the hills of the Western Ghats"
+            src="/images/place-distant-mountains.webp"
+            alt="Layered, misty ridges of the Western Ghats falling away into the distance"
             fill
             className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-se-dark/70 via-se-dark/10 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-se-dark/65 via-se-dark/10 to-transparent" />
         </div>
 
         {/* Text */}

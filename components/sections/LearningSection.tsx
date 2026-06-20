@@ -11,26 +11,26 @@ const activities = [
   {
     title: "Growing fungi",
     image: "/images/mushrooms-closeup.jpg",
-    alt: "Mushrooms growing in cultivation at Shanti Earth",
-    body: "Mushrooms sit at the heart of Vinay's approach to restoration. Spawn, substrates, cultivation, and the quiet, remarkable role fungi play in bringing land back to life.",
+    alt: "Oyster mushrooms growing in cultivation at Shanti Earth",
+    body: "Mushrooms sit at the heart of Vinay's approach to restoration. Spawn, substrates, growbags, and the quiet, remarkable role fungi play in bringing land back to life.",
+  },
+  {
+    title: "Soil, water and the food forest",
+    image: "/images/place-farm-garden-valley.jpg",
+    alt: "Terraced gardens on the slope overlooking a hazy valley",
+    body: "A food forest grows in layers, each doing a job. Compost turned, mulch laid down, water slowed and held on the contour, young trees tended through their first dry months.",
   },
   {
     title: "Foraging and forest awareness",
-    image: "/images/place-farm-garden-valley.jpg",
-    alt: "Trees on a ridge overlooking a vast hazy valley in the Western Ghats",
-    body: "Learn to pay attention. What grows here. What heals. What nourishes. What is best left untouched. The forest rewards curiosity and humility in equal measure.",
-  },
-  {
-    title: "Cooking with Rani Akka and Nikhita",
-    image: "/images/cooking-traditional.jpg",
-    alt: "Cooking over a traditional wood fire in the Shanti Earth kitchen",
-    body: "Food is one of the first ways people meet the land. Traditional South Indian cooking, farm ingredients, fermentation, preservation, and the simple pleasure of preparing a meal together.",
+    image: "/images/dog-forest-path.jpg",
+    alt: "A path winding into the dense forest of the Western Ghats",
+    body: "Learn to pay attention. What grows here, what nourishes, what is best left untouched. The forest rewards curiosity and humility in equal measure.",
   },
   {
     title: "Daily stewardship",
     image: "/images/avocado-harvest.jpg",
     alt: "Hands holding freshly harvested avocados from the farm",
-    body: "Planting, mulching, composting, harvesting, carrying, repairing, tending. Nothing glamorous. Everything meaningful. Karma yoga as it is understood here: caring for something larger than yourself.",
+    body: "Planting, mulching, composting, harvesting, carrying, repairing, tending. Nothing glamorous, everything meaningful. Karma yoga as it is understood here: caring for something larger than yourself.",
   },
 ];
 
@@ -43,8 +43,8 @@ export default function LearningSection() {
           <Reveal>
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
               <Image
-                src="/images/host-vinay-with-soil.webp"
-                alt="Vinay holding a handful of dark compost among the banana trees"
+                src="/images/work-the-farm.jpg"
+                alt="The terraced food forest of Shanti Earth, green against the hills"
                 fill
                 className="object-cover"
               />

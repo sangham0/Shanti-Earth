@@ -1,9 +1,10 @@
 export default function Footer() {
   const links = [
-    { label: "The rhythm", href: "#day" },
     { label: "The land", href: "#terrain" },
-    { label: "Stay", href: "#stay" },
+    { label: "A day here", href: "#day" },
+    { label: "The work", href: "#work" },
     { label: "The people", href: "#hosts" },
+    { label: "Stay", href: "#stay" },
     { label: "Practical", href: "#practical" },
     { label: "Write to us", href: "#enquire" },
   ];
@@ -36,11 +37,14 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between gap-4">
           <p className="font-body text-[0.8rem] text-white/30">
-            © 2026 Shanti Earth. All rights reserved.
+            © 2026 Shanti Earth
           </p>
-          <p className="font-body text-[0.8rem] text-white/30">
-            Private concept mockup. Not for public distribution.
-          </p>
+          <a
+            href="mailto:bookings@shanti.earth"
+            className="font-body text-[0.8rem] text-white/40 hover:text-white/70 transition-colors"
+          >
+            bookings@shanti.earth
+          </a>
         </div>
       </div>
     </footer>

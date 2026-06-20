@@ -4,15 +4,19 @@ import Reveal from "@/components/Reveal";
 export default function HealingSection() {
   return (
     <section className="relative bg-se-dark text-se-light py-28 md:py-40 overflow-hidden">
-      <div className="absolute inset-0 opacity-30">
+      <div className="absolute inset-0">
         <Image
-          src="/images/stars-night-cottage.jpg"
+          src="/images/land-rainbow.jpg"
           alt=""
           fill
           className="object-cover object-center"
           aria-hidden
         />
-        <div className="absolute inset-0 bg-se-dark/40" />
+        <div className="absolute inset-0 bg-se-dark/65" />
+        <div
+          className="absolute inset-0"
+          style={{ background: "radial-gradient(ellipse 80% 60% at 50% 50%, rgba(18,18,22,0.45), transparent 82%)" }}
+        />
       </div>
 
       <div className="relative z-10 max-w-3xl mx-auto px-6 md:px-12 lg:px-20 text-center">

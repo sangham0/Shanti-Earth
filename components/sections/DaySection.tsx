@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
-import { Sun, Moon, Coffee, Laptop, Sprout, Wind, Utensils, Mountain } from "lucide-react";
+import { Sun, Moon, Coffee, Laptop, Sprout, Wind, Utensils, Mountain, Users } from "lucide-react";
 
 const moments = [
   {
@@ -11,27 +11,33 @@ const moments = [
   },
   {
     icon: Sun,
-    time: "6:30",
+    time: "7:30 – 9:00",
     title: "Morning practice",
-    body: "Yoga, pranayama, and meditation with Michael. Classical foundations, gently held. No performance. No playlist. No need to be good at anything.",
+    body: "Yoga, pranayama, and meditation with Michael. Classical foundations, gently held. No performance, no playlist, no need to be good at anything.",
+  },
+  {
+    icon: Users,
+    time: "9:00 – 9:30",
+    title: "Together",
+    body: "A short community check-in: a little about the day ahead, and a quiet moment for personal reflection or to share.",
   },
   {
     icon: Coffee,
-    time: "8:00",
+    time: "10:00",
     title: "Breakfast",
-    body: "South Indian vegetarian food from the Shanti Earth kitchen. Warm, simple, seasonal, made with what the farm and the local market provide.",
+    body: "South Indian, warm, simple, and seasonal, with tea and coffee on the house. Made with what the farm and the local market provide.",
   },
   {
     icon: Laptop,
-    time: "9:00 to 1:00",
-    title: "Your time",
-    body: "Work, write, read, call home, rest, walk, or simply be quiet. WiFi is available. There is no co-working hall. You find your place: a room with a view, a shaded corner, a bench under trees.",
+    time: "The long middle",
+    title: "Your own hours",
+    body: "Work, write, read, call home, rest, walk, or simply be quiet. Lunch together around one. WiFi is available. There is no co-working hall, only a room with a view, a shaded corner, a bench under trees.",
   },
   {
     icon: Sprout,
     time: "Afternoon",
     title: "The land",
-    body: "Farming, foraging, composting, planting, mushroom work, building, cooking, carrying, learning. You take part in what is actually happening that day. Real participation, never a performance of it.",
+    body: "Farming, foraging, composting, planting, mushroom work, building, cooking, carrying, learning. You take part in what is actually happening that day, never a performance of it.",
   },
   {
     icon: Wind,
@@ -41,9 +47,9 @@ const moments = [
   },
   {
     icon: Utensils,
-    time: "7:30",
-    title: "Dinner",
-    body: "Light, warm, and made with care.",
+    time: "Dinner",
+    title: "The table",
+    body: "Light, warm, and shared, before the dark comes down over the hills.",
   },
   {
     icon: Moon,
