@@ -31,7 +31,13 @@ const moments = [
     icon: Laptop,
     time: "The long middle",
     title: "Your own hours",
-    body: "Work, write, read, call home, rest, walk, or simply be quiet. Lunch together around one. WiFi is available. There is no co-working hall, only a room with a view, a shaded corner, a bench under trees.",
+    body: "Work, write, read, call home, rest, walk, or simply be quiet. WiFi is available. There is no co-working hall, only a room with a view, a shaded corner, a bench under trees.",
+  },
+  {
+    icon: Utensils,
+    time: "1:30 – 2:30",
+    title: "Lunch",
+    body: "The midday meal, together at the table. Warm, simple, and seasonal, drawn from the farm and the day's cooking.",
   },
   {
     icon: Sprout,

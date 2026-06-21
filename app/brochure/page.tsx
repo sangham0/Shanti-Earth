@@ -617,19 +617,20 @@ export default function Brochure() {
               held by two quiet hours
             </p>
           </div>
-          <div className="space-y-[3.4mm]">
+          <div className="space-y-[2.6mm]">
             {[
               ["Before light", "Mist in the valley, the forest waking. A terrace, a shawl, and the sound of the hills beginning the day."],
               ["7:30 – 9:00", "Yoga, pranayama, and meditation with Michael. No need to be good at anything."],
               ["9:00 – 9:30", "A short community check-in: a little about the day ahead, and a quiet moment for reflection or to share."],
               ["10:00", "Breakfast is served. South Indian, warm, simple, and seasonal, with tea and coffee on the house."],
-              ["The long middle", "Your own hours. Work, write, rest, walk, or simply be quiet. Lunch together around one. WiFi is available."],
+              ["The long middle", "Your own hours. Work, write, rest, walk, or simply be quiet. WiFi is available."],
+              ["1:30 – 2:30", "Lunch, together at the table. Warm, simple, and seasonal, drawn from the farm."],
               ["Afternoon", "The land. Planting, foraging, mushrooms, cooking, building, learning, as the day calls for it."],
               ["5:30", "Evening practice. Meditation, breathwork, the day turning inward."],
               ["Dinner", "Light, warm, and shared, before the dark comes down over the hills."],
               ["After dark", "Cottage lights, the forest close, stars when the mist allows. The conversations that matter."],
             ].map(([t, b]) => (
-              <div key={t} className="flex gap-4 border-t border-se-border pt-[2.4mm]">
+              <div key={t} className="flex gap-4 border-t border-se-border pt-[2.2mm]">
                 <span className="font-body text-[0.6rem] font-medium uppercase tracking-wide text-se-accent w-[26mm] flex-none pt-1">{t}</span>
                 <span className="font-body font-light text-se-text/85 text-[0.86rem] leading-[1.55]">{b}</span>
               </div>
