@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import { LightboxImage } from "@/components/Lightbox";
 
 export default function PracticeSection() {
   return (
@@ -57,19 +57,17 @@ export default function PracticeSection() {
           <Reveal delay={0.1} className="order-first lg:order-last">
             <div className="space-y-3">
               <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
-                <Image
+                <LightboxImage
                   src="/images/practice-hall-open.jpg"
                   alt="The light-filled yoga hall at Shanti Earth, wooden floor and tall arched windows onto the trees"
-                  fill
                   className="object-cover"
                 />
               </div>
               <div className="relative aspect-[16/9] rounded-sm overflow-hidden hidden sm:block">
-                <Image
+                <LightboxImage
                   src="/images/practice-hall-view.jpg"
                   alt="The yoga hall opening onto the misty hills beyond"
-                  fill
-                  className="object-cover"
+                  className="object-cover object-[50%_60%]"
                 />
               </div>
             </div>

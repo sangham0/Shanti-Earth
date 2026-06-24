@@ -1,5 +1,18 @@
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import FoodGallery from "@/components/FoodGallery";
+import { LightboxImage } from "@/components/Lightbox";
+
+const gallery = [
+  { src: "/images/food-thali-banana.jpg", alt: "A South Indian thali served on a banana leaf", caption: "A thali, served on the banana leaf" },
+  { src: "/images/food-spread.jpg", alt: "A spread of rice, curries and fresh fruit with a pineapple", caption: "Whatever the farm is giving that week" },
+  { src: "/images/food-thali-colour.jpg", alt: "A colourful banana-leaf spread of rice, vegetables and fruit", caption: "Cooked over wood and flame" },
+  { src: "/images/food-serving.jpg", alt: "Food being served onto a banana leaf by hand", caption: "Carried to the communal table" },
+  { src: "/images/food-plated.jpg", alt: "A simply plated meal of rice and curry", caption: "Simple, seasonal, vegetarian" },
+  { src: "/images/food-table-shared.jpg", alt: "Two of the kitchen sharing a meal at the table", caption: "Most days, everyone eats together" },
+  { src: "/images/food-plated-leaf.jpg", alt: "Rice and salad on a banana leaf with fresh chutney", caption: "The simplest plate, the most nourishing" },
+  { src: "/images/food-thali-spread.jpg", alt: "An overhead spread of South Indian dishes and fruit", caption: "Podis ground fresh, pickles put up in season" },
+];
 
 export default function FoodSection() {
   return (
@@ -32,7 +45,7 @@ export default function FoodSection() {
                   kettle is rarely cold.
                 </p>
                 <p className="text-se-text">
-                  Sit at that table a while and you pick up things no recipe
+                  Sit near the kitchen a while and you pick up things no recipe
                   holds: how to judge a tempering by its sound, which leaf to add
                   and when, why the simplest plate can be the most nourishing.
                 </p>
@@ -43,24 +56,37 @@ export default function FoodSection() {
           <Reveal delay={0.1} className="order-first lg:order-last">
             <div className="grid grid-cols-2 gap-3">
               <div className="relative aspect-[3/4] rounded-sm overflow-hidden">
-                <Image
+                <LightboxImage
                   src="/images/cooking-traditional.jpg"
                   alt="Cooking over a traditional wood fire in the kitchen"
-                  fill
                   className="object-cover object-top"
                 />
               </div>
               <div className="relative aspect-[3/4] rounded-sm overflow-hidden mt-8">
-                <Image
-                  src="/images/food-idli.jpg"
-                  alt="A bowl of fresh steamed idli"
-                  fill
-                  className="object-cover"
+                <LightboxImage
+                  src="/images/kitchen-team.jpg"
+                  alt="Rani Akka and Nikhita, who cook for the table, together in the kitchen"
+                  className="object-cover object-center"
                 />
               </div>
             </div>
           </Reveal>
         </div>
+
+        {/* From the kitchen — a quiet slideshow, click any plate to enlarge */}
+        <Reveal delay={0.05}>
+          <div className="mt-14 md:mt-16">
+            <div className="flex items-end justify-between gap-6 mb-5">
+              <p className="text-[0.65rem] font-body font-medium uppercase tracking-[0.22em] text-se-muted">
+                From the kitchen
+              </p>
+              <p className="font-body text-[0.7rem] text-se-muted/80 hidden sm:block">
+                Click any photo to enlarge
+              </p>
+            </div>
+            <FoodGallery items={gallery} />
+          </div>
+        </Reveal>
 
         <Reveal delay={0.05}>
           <div className="relative h-64 md:h-96 rounded-sm overflow-hidden mt-12">

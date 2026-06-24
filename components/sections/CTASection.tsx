@@ -38,8 +38,12 @@ export default function CTASection() {
         <Reveal delay={0.1}>
           <p className="mt-8 font-body text-white/70 text-sm">
             Or simply write to{" "}
-            <a href="mailto:bookings@shanti.earth" className="text-white underline underline-offset-4 decoration-se-accent hover:text-se-accent transition-colors">
-              bookings@shanti.earth
+            <a href="mailto:shantifarmsandcamping@gmail.com" className="text-white underline underline-offset-4 decoration-se-accent hover:text-se-accent transition-colors">
+              shantifarmsandcamping@gmail.com
+            </a>
+            {" "}or message us on{" "}
+            <a href="https://wa.me/918903109993" target="_blank" rel="noopener noreferrer" className="text-white underline underline-offset-4 decoration-se-accent hover:text-se-accent transition-colors">
+              WhatsApp
             </a>
           </p>
         </Reveal>

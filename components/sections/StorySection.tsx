@@ -2,12 +2,12 @@ import Image from "next/image";
 import Reveal from "@/components/Reveal";
 
 const stats = [
-  ["10", "acres rescued"],
+  ["10", "acres revived"],
   ["~10", "years of work"],
-  ["5", "cottages & houses"],
-  ["20", "guests at most"],
+  ["5", "cottages & cabins"],
+  ["15", "guests at most"],
   ["3", "meals a day"],
-  ["365", "days open"],
+  ["365", "days growing in abundance"],
 ];
 
 export default function StorySection() {
@@ -32,18 +32,20 @@ export default function StorySection() {
                 The story of the land
               </p>
               <h2 className="font-display font-semibold text-[2.3rem] sm:text-[2.9rem] leading-[1.1] text-se-text mb-7">
-                From tired ground to
+                From abandoned farms to
                 <br />
-                <em>a young forest.</em>
+                <em>a young food forest.</em>
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
               <div className="space-y-5 font-body font-light text-se-muted text-[1.02rem] leading-[1.85]">
                 <p>
-                  When Vinay first came to this hillside, the land was tired.
-                  Years of chemical farming had left the soil thin and the slopes
-                  bare. For most of a decade since, he and the community around
-                  him have been turning it back into a living food forest.
+                  When Vinay first came to this hillside, the land was slowly
+                  healing but overgrown with invasive species, trees dying out,
+                  and years of chemical farming had left the soil depleted,
+                  leading to frequent landslides. For most of a decade since, he
+                  and the community around him have been turning it back into a
+                  living food forest.
                 </p>
                 <p>
                   The method is myco-permaculture: working with fungi, the quiet

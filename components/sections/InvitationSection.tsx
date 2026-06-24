@@ -39,8 +39,9 @@ export default function InvitationSection() {
                 It is a living experiment in a different way of being.
               </p>
               <p>
-                Tucked into the mountains outside Nellivarai, it is part farm,
-                part forest, part community, part practice space. Daily life
+                Tucked into the mountains outside Prakashpuram in Nellivarai, it
+                is part farm, part forest, part community, part practice space.
+                Daily life
                 turns on simple things: movement, meditation, meaningful work,
                 food from the land, the slow business of restoring an ecosystem,
                 good conversation, rest, and the changing moods of the weather.

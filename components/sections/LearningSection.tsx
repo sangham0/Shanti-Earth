@@ -12,7 +12,7 @@ const activities = [
     title: "Growing fungi",
     image: "/images/mushrooms-closeup.jpg",
     alt: "Oyster mushrooms growing in cultivation at Shanti Earth",
-    body: "Mushrooms sit at the heart of Vinay's approach to restoration. Spawn, substrates, growbags, and the quiet, remarkable role fungi play in bringing land back to life.",
+    body: "The kindness of mother earth sits at the heart of Vinay's approach to restoration, along with patience, hard work, surrender, and the quiet, remarkable role fungi play in bringing land back to life.",
   },
   {
     title: "Soil, water and the food forest",
@@ -73,9 +73,8 @@ export default function LearningSection() {
               </p>
               <p className="text-se-text">
                 Every tree has a story. Every terrace was built by hand. Every
-                mushroom bed, pathway, compost pile, and harvest is part of a
-                larger process still unfolding. Guests arrive in the middle of
-                that story.
+                mushroom bed, pathway, and harvest is part of a larger process
+                still unfolding. Guests arrive in the middle of that story.
               </p>
             </div>
           </Reveal>

@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import { LightboxImage } from "@/components/Lightbox";
 
 function Caption({ name, line }: { name: string; line: string }) {
   return (
-    <div className="absolute inset-0 flex flex-col justify-end p-5 bg-gradient-to-t from-se-dark/85 via-se-dark/15 to-transparent">
+    <div className="pointer-events-none absolute inset-0 flex flex-col justify-end p-5 bg-gradient-to-t from-se-dark/85 via-se-dark/15 to-transparent">
       <p className="font-display italic text-white text-xl leading-none mb-1">{name}</p>
       <p className="font-body font-light text-white/80 text-[0.8rem] leading-snug max-w-[24ch]">
         {line}
@@ -37,11 +38,11 @@ export default function StaySection() {
         <Reveal delay={0.05}>
           <div className="grid sm:grid-cols-2 gap-3 mb-3">
             <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
-              <Image src="/images/stay-shanti-bedroom.jpg" alt="The warm wood-lined interior of Shanti Home" fill className="object-cover" />
+              <LightboxImage src="/images/stay-shanti-bedroom.jpg" alt="The warm wood-lined interior of Shanti Home" className="object-cover" />
               <Caption name="Shanti Home" line="Earth-walled, warm wood, and a kitchen of its own." />
             </div>
             <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
-              <Image src="/images/stay-sujata-detail.jpg" alt="Cob walls set with coloured glass inside Sujata Home" fill className="object-cover" />
+              <LightboxImage src="/images/stay-sujata-detail.jpg" alt="Cob walls set with coloured glass inside Sujata Home" className="object-cover" />
               <Caption name="Sujata Home" line="A larger cob house, coloured glass, its own kitchen." />
             </div>
           </div>
@@ -51,17 +52,17 @@ export default function StaySection() {
         <Reveal delay={0.05}>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div className="relative aspect-[3/4] md:aspect-auto md:row-span-1 md:h-full rounded-sm overflow-hidden">
-              <Image src="/images/stay-cottage-balcony-view.jpg" alt="A cottage balcony opening into the green" fill className="object-cover" />
+              <LightboxImage src="/images/stay-cottage-balcony-view.jpg" alt="A cottage balcony opening into the green" className="object-cover" />
               <Caption name="Garden cottages" line="Three, each ensuite, opening to the valley." />
             </div>
             <div className="relative aspect-[3/4] md:aspect-auto rounded-sm overflow-hidden">
-              <Image src="/images/stay-cottage-bed.jpg" alt="A simple, characterful cottage room" fill className="object-cover" />
+              <LightboxImage src="/images/stay-cottage-bed.jpg" alt="A simple, characterful cottage room" className="object-cover" />
             </div>
             <div className="relative aspect-[3/4] md:aspect-auto rounded-sm overflow-hidden">
-              <Image src="/images/stay-cottage-exterior.jpg" alt="A garden cottage set into the slope" fill className="object-cover" />
+              <LightboxImage src="/images/stay-cottage-exterior.jpg" alt="A garden cottage set into the slope" className="object-cover" />
             </div>
             <div className="relative aspect-[3/4] md:aspect-auto rounded-sm overflow-hidden">
-              <Image src="/images/accommodation-tent-camping.jpg" alt="Thatched tents tucked into the hillside" fill className="object-cover" />
+              <LightboxImage src="/images/accommodation-tent-camping.jpg" alt="Thatched tents tucked into the hillside" className="object-cover" />
               <Caption name="Under canvas" line="A few thatched tents, open all year." />
             </div>
           </div>

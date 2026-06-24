@@ -19,6 +19,7 @@ const notForYou = [
   "You are uncomfortable with insects, mud, rain, animals, or steep paths",
   "You want the idea of nature without the reality of nature",
   "You prefer not to take part in community life",
+  "You are currently in active substance dependency or addiction, such as alcoholism",
 ];
 
 export default function FitForSection() {

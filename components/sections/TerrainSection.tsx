@@ -23,9 +23,9 @@ export default function TerrainSection() {
               The land
             </p>
             <p className="font-body font-light text-white/80 text-lg sm:text-xl max-w-2xl mb-6 leading-relaxed">
-              The Western Ghats are among the oldest mountain ranges on Earth, a
-              recognised biodiversity hotspot wrapped in cloud for much of the
-              year.
+              The Western Ghats are among the oldest mountain ranges on Earth. We
+              are in one of the top ten biodiversity hotspots in the world,
+              wrapped in cloud for much of the year.
             </p>
             <h2 className="font-display font-bold italic text-[3rem] sm:text-[4.2rem] lg:text-[5.4rem] leading-[1] text-white drop-shadow-[0_2px_20px_rgba(0,0,0,0.4)]">
               Older even than

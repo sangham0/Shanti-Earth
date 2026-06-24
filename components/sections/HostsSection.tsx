@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import { LightboxImage } from "@/components/Lightbox";
 
 const guides = [
   {
@@ -17,7 +17,7 @@ const guides = [
     role: "Kitchen · Nourishment · Hospitality",
     image: "/images/host-nikhita.jpg",
     objectPos: "object-center",
-    alt: "Nikhita seated at a wooden table in the dining space",
+    alt: "Nikhita smiling in the kitchen at Shanti Earth",
     bio: "Nikhita is a chef and caterer by trade, and one of the people who keeps daily life here running. She has a real love of feeding people well. In her hands the kitchen becomes somewhere you want to linger, and the food carries the flavour of the place it came from. If you want to learn your way around a pot, she is glad of the company.",
   },
   {
@@ -25,8 +25,8 @@ const guides = [
     note: "",
     role: "Traditional South Indian Cooking",
     image: "/images/host-rani-akka.jpg",
-    objectPos: "object-center",
-    alt: "Rani Akka in the kitchen, wearing a bright saree",
+    objectPos: "object-[50%_28%]",
+    alt: "Rani Akka in a bright saree, carrying a plate of food by the kitchen door",
     bio: "Akka means elder sister. Rani Akka has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking did not come from any school. It came from a lifetime of doing it, with local ingredients and the old methods, and it shows. Her dosai and idli are quietly something to look forward to. Spend an afternoon in the kitchen with her and you will leave knowing something you cannot quite put into words.",
   },
 ];
@@ -57,10 +57,9 @@ export default function HostsSection() {
         <Reveal>
           <div className="grid lg:grid-cols-[0.8fr_1fr] gap-10 lg:gap-16 items-center mb-20 pb-20 border-b border-se-border">
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden max-w-sm">
-              <Image
+              <LightboxImage
                 src="/images/host-vinay-portrait.jpg"
                 alt="Vinay smiling on the terrace, the forest behind him"
-                fill
                 className="object-cover object-center"
               />
             </div>
@@ -74,9 +73,13 @@ export default function HostsSection() {
               </p>
               <div className="space-y-4 font-body font-light text-se-muted text-[0.98rem] leading-[1.8]">
                 <p className="font-display italic text-xl text-se-text leading-snug">
-                  Long before Shanti Earth was a place others could visit, it was
-                  a question Vinay kept asking himself: how do we live in a way
-                  that nourishes both people and the Earth?
+                  Long before Shanti Earth was a place others could visit, a
+                  version of Vinay arrived who was struggling with the
+                  inconsistencies of modern life, looking for something real and
+                  meaningful to dedicate his life towards. It was the raw and
+                  untamed forest that inspired him to look within for a way to
+                  live that nourishes the self, the community, and the broader
+                  ecosystem of life on the planet.
                 </p>
                 <p>
                   His path ran through engineering, photography, farming,
@@ -93,8 +96,16 @@ export default function HostsSection() {
                   He remains both steward and student of the land, as ready to
                   talk fungi at dawn as to sit quietly at dusk. People who spend
                   time with him tend to leave thinking a little differently about
-                  how a life might be arranged.
+                  how a life might be lived.
                 </p>
+                <blockquote className="mt-7 border-l-2 border-se-accent pl-6">
+                  <p className="font-display italic text-[1.35rem] leading-[1.45] text-se-text">
+                    Come live and get inspired to create an oasis out of yourself
+                    wherever you decide to grow roots. Let this be a reminder that
+                    the determination of even a single person can make a positive
+                    impact in their lifetime.
+                  </p>
+                </blockquote>
               </div>
             </div>
           </div>
@@ -106,10 +117,9 @@ export default function HostsSection() {
             <Reveal key={g.name} delay={i * 0.1}>
               <article>
                 <div className="relative aspect-[3/4] rounded-sm overflow-hidden mb-5 bg-se-bg">
-                  <Image
+                  <LightboxImage
                     src={g.image}
                     alt={g.alt}
-                    fill
                     className={`object-cover ${g.objectPos}`}
                   />
                 </div>
@@ -152,13 +162,13 @@ export default function HostsSection() {
             </div>
             <div className="grid grid-cols-3 grid-rows-2 gap-3 h-[280px] sm:h-[320px]">
               <div className="relative col-span-2 row-span-2 rounded-sm overflow-hidden">
-                <Image src="/images/life-gathering.jpg" alt="People gathered together in the evening" fill className="object-cover" style={{ objectPosition: "35% 50%" }} />
+                <LightboxImage src="/images/life-gathering.jpg" alt="People gathered together in the evening" className="object-cover" style={{ objectPosition: "35% 50%" }} />
               </div>
               <div className="relative rounded-sm overflow-hidden">
-                <Image src="/images/life-hike.jpg" alt="Walking the hills together" fill className="object-cover" />
+                <LightboxImage src="/images/life-hike.jpg" alt="Walking the hills together" className="object-cover" hint={false} />
               </div>
               <div className="relative rounded-sm overflow-hidden">
-                <Image src="/images/life-cats.jpg" alt="The farm cats, entirely at home" fill className="object-cover" />
+                <LightboxImage src="/images/life-cats.jpg" alt="The farm cats, entirely at home" className="object-cover" hint={false} />
               </div>
             </div>
           </div>

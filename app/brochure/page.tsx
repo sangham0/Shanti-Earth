@@ -222,7 +222,7 @@ export default function Brochure() {
 
         <div className="absolute top-[20mm] left-0 right-0 flex flex-col items-center">
           <Mark className="w-[15mm] h-[15mm] text-white/90 mb-4" />
-          <Eyebrow className="text-white/75">Est. on a tired hillside, now a forest</Eyebrow>
+          <Eyebrow className="text-white/75">Est. on abandoned farmland, now a forest</Eyebrow>
         </div>
 
         <div className="absolute bottom-[26mm] left-0 right-0 px-[24mm] text-center">
@@ -292,10 +292,11 @@ export default function Brochure() {
         <div className="grid grid-cols-[1fr_52mm] gap-10 flex-1">
           <div className="space-y-4 font-body font-light text-se-muted text-[0.93rem] leading-[1.85]">
             <p className="dropcap text-se-text">
-              When I first came to this hillside, the land was tired. Years of
-              chemical farming and neglect had left the soil thin and the slopes
-              bare. I was tired too, in my own way, after a life spent first as
-              an engineer and then behind a camera. I came looking for a
+              When I first came to this hillside, the land was slowly healing but
+              overgrown with invasive species, trees dying out, and years of
+              chemical farming had left the soil depleted, leading to frequent
+              landslides. I was tired too, in my own way, after a life spent first
+              as an engineer and then behind a camera. I came looking for a
               different way to live, and I stayed to help the land find one.
             </p>
             <p>
@@ -349,8 +350,9 @@ export default function Brochure() {
               experiment in a different way of being.
             </p>
             <p>
-              Tucked into the mountains outside Nellivarai, it is part farm, part
-              forest, part community, part practice space. Daily life turns on
+              Tucked into the mountains outside Prakashpuram in Nellivarai, it is
+              part farm, part forest, part community, part practice space. Daily
+              life turns on
               simple things: movement, meditation, meaningful work, food from the
               land, the slow business of restoring an ecosystem, good
               conversation, rest, and the changing moods of the weather.
@@ -380,7 +382,7 @@ export default function Brochure() {
       <Frame chapter="The Place">
         <Eyebrow className="text-se-muted mb-4">The story of the land</Eyebrow>
         <h2 className="font-display text-[2.9rem] leading-[1.04] mb-7">
-          From tired ground to <em>a young forest.</em>
+          From abandoned farms to <em>a young food forest.</em>
         </h2>
         <div className="grid grid-cols-[1.05fr_1fr] gap-9 flex-1">
           <div className="relative rounded-sm overflow-hidden">
@@ -410,12 +412,12 @@ export default function Brochure() {
           </div>
         </div>
         <div className="mt-7 pt-6 border-t border-se-border grid grid-cols-6 gap-3">
-          <Stat figure="10" label="acres rescued" />
+          <Stat figure="10" label="acres revived" />
           <Stat figure="~10" label="years of work" />
-          <Stat figure="5" label="cottages & houses" />
-          <Stat figure="20" label="guests at most" />
+          <Stat figure="5" label="cottages & cabins" />
+          <Stat figure="15" label="guests at most" />
           <Stat figure="3" label="meals a day" />
-          <Stat figure="365" label="days open" />
+          <Stat figure="365" label="days in abundance" />
         </div>
       </Frame>
 
@@ -439,9 +441,10 @@ export default function Brochure() {
         </div>
         <div className="grid grid-cols-2 gap-9 font-body font-light text-white/80 text-[0.9rem] leading-[1.8]">
           <p>
-            These hills are one of the planet's great living libraries, a
-            recognised biodiversity hotspot fed by the monsoon and wrapped in
-            cloud for much of the year. Forests cling to the slopes. Rain arrives
+            These hills are one of the planet's great living libraries, one of
+            the top ten biodiversity hotspots in the world, fed by the monsoon
+            and wrapped in cloud for much of the year. Forests cling to the
+            slopes. Rain arrives
             without warning. The seasons are marked less by the calendar than by
             flowering trees, migrating birds, and mushrooms pushing up from
             fallen wood.
@@ -475,7 +478,8 @@ export default function Brochure() {
           </p>
           <p>
             These animals matter here, not least to the Adivasi peoples who have
-            lived alongside these forests far longer than any of us. We keep our
+            lived in these forests far longer than any of us and revere the bison
+            as a deity. We keep our
             distance, keep the nights quiet, and count it a good day when one
             passes through. This is their forest. We are the visitors.
           </p>
@@ -741,7 +745,8 @@ export default function Brochure() {
         </div>
         <div className="grid grid-cols-2 gap-9 font-body font-light text-se-muted text-[0.92rem] leading-[1.85]">
           <p>
-            Mushrooms sit at the heart of Vinay's approach to restoration. Their
+            The kindness of mother earth sits at the heart of Vinay's approach to
+            restoration, along with patience, hard work, and surrender. Their
             fine threads, the mycelium, knit the soil together, break down dead
             wood, and feed the trees through roots you cannot see. Learn the
             craft of it: preparing spawn and substrate, tending growbags, and
@@ -807,7 +812,7 @@ export default function Brochure() {
             farm is giving that week.
           </p>
           <p className="font-body font-light text-se-muted text-[0.9rem] leading-[1.8]">
-            Sit at that table a while and you pick up things no recipe holds: how
+            Sit near the kitchen a while and you pick up things no recipe holds: how
             to judge a tempering by its sound, which leaf to add and when, why the
             simplest plate can be the most nourishing. Tea and coffee are on the
             house at breakfast, and the kettle is rarely cold.
@@ -848,10 +853,13 @@ export default function Brochure() {
             <Img src="/images/host-vinay-portrait.jpg" alt="Vinay on the terrace" />
           </div>
           <div className="space-y-4 font-body font-light text-se-muted text-[0.92rem] leading-[1.85]">
-            <p className="font-display italic text-se-text text-xl leading-snug">
-              Long before Shanti Earth was a place others could visit, it was a
-              question Vinay kept asking himself: how do we live in a way that
-              nourishes both people and the Earth?
+            <p className="font-display italic text-se-text text-lg leading-snug">
+              Long before Shanti Earth was a place others could visit, a version
+              of Vinay arrived who was struggling with the inconsistencies of
+              modern life, looking for something real and meaningful to dedicate
+              his life towards. It was the raw and untamed forest that inspired
+              him to look within for a way to live that nourishes the self, the
+              community, and the broader ecosystem of life on the planet.
             </p>
             <p>
               His path ran through engineering, then photography, and finally to
@@ -864,8 +872,16 @@ export default function Brochure() {
               He remains both steward and student of the land, as ready to talk
               fungi at dawn as to sit quietly at dusk. People who spend time with
               him tend to leave thinking a little differently about how a life
-              might be arranged.
+              might be lived.
             </p>
+            <blockquote className="border-l-2 border-se-accent pl-5 mt-1">
+              <p className="font-display italic text-se-text text-[1.15rem] leading-[1.4]">
+                Come live and get inspired to create an oasis out of yourself
+                wherever you decide to grow roots. Let this be a reminder that the
+                determination of even a single person can make a positive impact
+                in their lifetime.
+              </p>
+            </blockquote>
           </div>
         </div>
       </Frame>
@@ -915,7 +931,7 @@ export default function Brochure() {
           ].map(([img, name, role, bio]) => (
             <div key={name} className="flex flex-col">
               <div className="relative h-[88mm] rounded-sm overflow-hidden mb-4">
-                <Img src={img} alt={name} />
+                <Img src={img} alt={name} className="object-[50%_18%]" />
               </div>
               <h3 className="font-display text-2xl text-se-text leading-tight">{name}</h3>
               <p className="font-body text-[0.6rem] uppercase tracking-[0.14em] text-se-accent mb-3 mt-1">{role}</p>
@@ -1143,7 +1159,7 @@ export default function Brochure() {
               from years of pressure, grieving, changing direction, or recovering
               from burnout. Shanti Earth does not promise healing. It offers
               conditions that can support it: rhythm, quiet, practice, clean food,
-              mountain air, honest company, and a great deal of green.
+              mountain air, honest company, and a great deal of nature.
             </p>
             <p>
               For those who are curious, Vinay also offers optional Brown's gas
@@ -1224,6 +1240,7 @@ export default function Brochure() {
                 "You are uneasy with insects, mud, rain, animals, or steep paths",
                 "You want the idea of nature without the reality of it",
                 "You would rather not take part in community life",
+                "You are in active substance dependency or addiction, such as alcoholism",
               ].map((t) => (
                 <li key={t} className="flex gap-2.5">
                   <span className="text-se-muted mt-0.5">·</span>
@@ -1256,7 +1273,7 @@ export default function Brochure() {
         </h2>
         <div className="grid grid-cols-3 gap-8 mb-7">
           {[
-            ["Where it is", "Outside Nellivarai, near Kodaikanal, in the Tamil Nadu hills of the Western Ghats, close to protected forest on all sides and country that is still genuinely wild."],
+            ["Where it is", "In Nellivarai, outside Prakashpuram, near Kodaikanal, in the Tamil Nadu hills of the Western Ghats. The land sits inside a protected reserve forest, in country that is still genuinely wild."],
             ["Getting here", "We help arrange transport by local means from any airport, railway station, or from Kodaikanal itself. The last stretch is a simple fifteen-minute walk in from where the road ends, so pack light."],
             ["Arrive before dark", "Plan to reach us before five in the afternoon. This is a reserved-forest area, the light goes quickly, and arriving in daylight makes the walk in a pleasure rather than a puzzle."],
           ].map(([h, b]) => (
@@ -1280,7 +1297,7 @@ export default function Brochure() {
         <div className="grid grid-cols-2 gap-x-12 gap-y-0 flex-1">
           {[
             ["Length of stay", "Two weeks or more is preferred, long enough for the rhythm to do its quiet work. Longer is often better."],
-            ["Accommodation", "Two earth-built houses with their own kitchens, three garden cottages, and a few tents. Capacity is around twenty, usually kept smaller."],
+            ["Accommodation", "Two earth-built houses with their own kitchens, three garden cottages, and a few tents. Capacity is around fifteen, usually kept smaller."],
             ["Meals", "Three vegetarian South Indian meals a day, village-style and seasonal, shared at the communal table. Tea and coffee on the house at breakfast."],
             ["What is included", "Morning and evening practice, three daily meals, WiFi, the run of the land, a share in its work, and a guided walk into the wilderness."],
             ["What is extra", "Counselling with Michael, Brown's gas sessions, cooking your own in the houses, and farm products to take home."],
@@ -1334,8 +1351,9 @@ export default function Brochure() {
               <p>
                 There is no automated booking. Tell us a little about yourself:
                 who you are, when you are thinking of coming, how long you might
-                stay, and what draws you here. Mention anything we should know,
-                dietary needs, mobility, children, and any questions.
+                stay, how many of you there are, and what draws you here. Mention
+                anything we should know, dietary needs, mobility, children, and
+                any questions.
               </p>
               <p>
                 Someone will reply personally, usually within a few days. From
@@ -1344,7 +1362,9 @@ export default function Brochure() {
             </div>
             <div className="mt-8 pt-6 border-t border-se-border">
               <p className="font-body text-[0.62rem] uppercase tracking-[0.2em] text-se-muted mb-2">Write to</p>
-              <p className="font-display italic text-2xl text-se-accent">bookings@shanti.earth</p>
+              <p className="font-display italic text-[1.5rem] text-se-accent leading-tight">shantifarmsandcamping@gmail.com</p>
+              <p className="font-body text-[0.62rem] uppercase tracking-[0.2em] text-se-muted mt-3 mb-1">Or message us</p>
+              <p className="font-display italic text-xl text-se-accent">WhatsApp · +91 89031 09993</p>
             </div>
           </div>
         </div>
@@ -1360,7 +1380,8 @@ export default function Brochure() {
           <Mark className="w-[16mm] h-[16mm] text-white/90 mx-auto mb-7" />
           <h2 className="font-display italic text-[2.6rem] leading-tight mb-6 drop-shadow-[0_1px_12px_rgba(0,0,0,0.4)]">Come, stay a while.</h2>
           <div className="w-12 h-px bg-se-accent mx-auto mb-6" />
-          <p className="font-display text-xl text-white mb-1">bookings@shanti.earth</p>
+          <p className="font-display text-xl text-white mb-1">shantifarmsandcamping@gmail.com</p>
+          <p className="font-body text-white/80 text-sm mb-3">WhatsApp · +91 89031 09993</p>
           <Eyebrow className="text-white/70">Nellivarai · Kodaikanal · Western Ghats</Eyebrow>
         </div>
         <Contours className="absolute bottom-[12mm] left-1/2 -translate-x-1/2 w-[120mm] h-[20mm] text-white" opacity={0.18} />

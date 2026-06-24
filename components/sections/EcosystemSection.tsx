@@ -42,9 +42,9 @@ export default function EcosystemSection() {
                 </p>
                 <p>
                   These animals matter here, not least to the Adivasi peoples who
-                  have lived alongside these forests far longer than any of us. We
-                  keep our distance, keep the nights quiet, and count it a good
-                  day when one passes through.
+                  have lived in these forests far longer than any of us and revere
+                  the bison as a deity. We keep our distance, keep the nights
+                  quiet, and count it a good day when one passes through.
                 </p>
                 <p className="font-display italic text-se-text text-[1.4rem] leading-[1.4] pt-2">
                   This is their forest. We are the visitors.

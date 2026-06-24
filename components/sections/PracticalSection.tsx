@@ -3,7 +3,7 @@ import Reveal from "@/components/Reveal";
 const items = [
   {
     label: "Where",
-    body: "Outside Nellivarai near Kodaikanal, Tamil Nadu, in the Western Ghats. The land sits close to protected forest on all sides, in country that is still genuinely wild.",
+    body: "In Nellivarai, outside Prakashpuram, near Kodaikanal, Tamil Nadu, in the Western Ghats. The land sits inside a protected reserve forest, in country that is still genuinely wild.",
   },
   {
     label: "Getting here",
@@ -19,7 +19,7 @@ const items = [
   },
   {
     label: "Accommodation",
-    body: "Two earth-built houses with their own kitchens, Shanti and Sujata, three garden cottages with ensuite bathrooms, and a few thatched tents. Capacity reaches around twenty, though it is usually kept smaller.",
+    body: "Two earth-built houses with their own kitchens, Shanti and Sujata, three garden cottages with ensuite bathrooms, and a few thatched tents. Capacity reaches around fifteen, though it is usually kept smaller.",
   },
   {
     label: "Food",

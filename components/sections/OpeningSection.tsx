@@ -18,9 +18,9 @@ export default function OpeningSection() {
         <Reveal delay={0.1}>
           <p className="font-body font-light text-se-muted text-[1.05rem] sm:text-[1.15rem] leading-[1.9] max-w-xl mx-auto">
             Shanti Earth is a small farm and forest in the hills of South India.
-            Ten acres of tired land brought slowly back to life, where a handful
-            of people live by a quieter rhythm, and a few guests come to share it
-            for weeks or months at a time.
+            Ten acres of abandoned farm land brought slowly back to life, where a
+            handful of people live by a quieter rhythm, and a few guests come to
+            share it for weeks or months at a time.
           </p>
         </Reveal>
       </div>

@@ -39,12 +39,22 @@ export default function Footer() {
           <p className="font-body text-[0.8rem] text-white/30">
             © 2026 Shanti Earth
           </p>
-          <a
-            href="mailto:bookings@shanti.earth"
-            className="font-body text-[0.8rem] text-white/40 hover:text-white/70 transition-colors"
-          >
-            bookings@shanti.earth
-          </a>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-x-6 gap-y-2">
+            <a
+              href="mailto:shantifarmsandcamping@gmail.com"
+              className="font-body text-[0.8rem] text-white/40 hover:text-white/70 transition-colors"
+            >
+              shantifarmsandcamping@gmail.com
+            </a>
+            <a
+              href="https://wa.me/918903109993"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-body text-[0.8rem] text-white/40 hover:text-white/70 transition-colors"
+            >
+              WhatsApp · +91 89031 09993
+            </a>
+          </div>
         </div>
       </div>
     </footer>

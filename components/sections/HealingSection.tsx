@@ -41,7 +41,7 @@ export default function HealingSection() {
             <p className="text-white/90">
               Shanti Earth does not promise healing. It offers conditions that
               can support it: rhythm, quiet, practice, clean food, mountain air,
-              movement, honest company, and a great deal of green.
+              movement, honest company, and a great deal of nature.
             </p>
             <p>
               For those who are curious, Vinay also offers optional Brown's gas

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import { LightboxImage } from "@/components/Lightbox";
 
 const tiles = [
   { src: "/images/flora-passionflower.jpg", cap: "Passion-flower", big: true },
@@ -40,9 +40,9 @@ export default function ColourSection() {
                   t.big ? "col-span-2 row-span-2" : ""
                 }`}
               >
-                <Image src={t.src} alt={t.cap} fill className="object-cover" />
-                <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/45 to-transparent" />
-                <p className="absolute bottom-3 left-4 font-body text-[0.62rem] uppercase tracking-[0.14em] text-white/90">
+                <LightboxImage src={t.src} alt={t.cap} className="object-cover" hint={false} />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/45 to-transparent" />
+                <p className="pointer-events-none absolute bottom-3 left-4 font-body text-[0.62rem] uppercase tracking-[0.14em] text-white/90">
                   {t.cap}
                 </p>
               </div>

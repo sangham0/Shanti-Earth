@@ -20,10 +20,11 @@ import PracticalSection from "@/components/sections/PracticalSection";
 import CTASection from "@/components/sections/CTASection";
 import EnquireCTA from "@/components/EnquireCTA";
 import Footer from "@/components/Footer";
+import { LightboxProvider } from "@/components/Lightbox";
 
 export default function Home() {
   return (
-    <>
+    <LightboxProvider>
       <SiteHeader />
       <main>
         {/* Arrival */}
@@ -61,8 +62,8 @@ export default function Home() {
         <FoodSection />
 
         <EnquireCTA
-          title="This is roughly the shape of a month here."
-          body="Mornings of practice, long afternoons on the land, meals at the communal table, and a great deal of green."
+          title="This is roughly the shape of a day here."
+          body="Mornings of practice, long afternoons on the land, meals at the communal table, and a great deal of nature."
         />
 
         {/* The people & staying */}
@@ -88,6 +89,6 @@ export default function Home() {
         <CTASection />
       </main>
       <Footer />
-    </>
+    </LightboxProvider>
   );
 }
