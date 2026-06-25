@@ -59,7 +59,7 @@ export default function PracticeSection() {
               <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
                 <LightboxImage
                   src="/images/practice-hall-open.jpg"
-                  alt="The light-filled yoga hall at Shanti Earth, wooden floor and tall arched windows onto the trees"
+                  alt="Mountain peaks framed through the wide windows of the yoga hall at Shanti Earth"
                   className="object-cover"
                 />
               </div>

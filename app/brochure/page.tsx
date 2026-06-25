@@ -297,13 +297,15 @@ export default function Brochure() {
               chemical farming had left the soil depleted, leading to frequent
               landslides. I was tired too, in my own way, after a life spent first
               as an engineer and then behind a camera. I came looking for a
-              different way to live, and I stayed to help the land find one.
+              different way to live, and the land gave me one.
             </p>
             <p>
               Nearly ten years on, the trees we planted give shade. Mushrooms
               grow from fallen wood. The soil holds water again, and birds we
               had not seen in years have returned. Shanti Earth is not finished,
               and it never will be. That is rather the point.
+              At shanti earth, it is a space to cultivate human beings through
+              experiencing the natural abundance.
             </p>
             <p>
               We open our gates to people who want to live close to all of this
@@ -674,7 +676,7 @@ export default function Brochure() {
           </div>
           <div className="grid grid-rows-[1.4fr_1fr] gap-3 h-full">
             <div className="relative rounded-sm overflow-hidden">
-              <Img src="/images/practice-hall-open.jpg" alt="The light-filled yoga hall with tall arched windows" />
+              <Img src="/images/practice-hall-open.jpg" alt="Mountain peaks framed through the wide windows of the yoga hall" />
             </div>
             <div className="relative rounded-sm overflow-hidden">
               <Img src="/images/practice-hall-view.jpg" alt="The yoga hall opening onto the misty hills" />
