@@ -5,11 +5,16 @@ import { MessageCircle } from "lucide-react";
 
 const EMAIL = "shantifarmsandcamping@gmail.com";
 const WHATSAPP = "918903109993";
+// Formsubmit relays the enquiry to EMAIL with no backend of our own. The AJAX
+// endpoint is CORS-enabled and returns JSON, so we stay on the page.
+const ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`;
 
 const field =
   "w-full bg-white/80 border border-se-border rounded-md px-4 py-3 font-body text-[0.95rem] text-se-text placeholder:text-se-muted/60 focus:outline-none focus:border-se-accent focus:ring-1 focus:ring-se-accent/40 transition";
 const labelCls =
   "block font-body text-[0.62rem] uppercase tracking-[0.16em] text-se-muted mb-2";
+
+type Status = "idle" | "sending" | "sent" | "error";
 
 export default function EnquireForm() {
   const [f, setF] = useState({
@@ -20,6 +25,9 @@ export default function EnquireForm() {
     count: "",
     message: "",
   });
+  const [hp, setHp] = useState(""); // honeypot — humans never fill this
+  const [status, setStatus] = useState<Status>("idle");
+
   const upd =
     (k: keyof typeof f) =>
     (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
@@ -36,14 +44,41 @@ export default function EnquireForm() {
     return lines.join("\n");
   };
 
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent(
-      `Enquiry about a stay${f.name ? ` — ${f.name}` : ""}`
-    );
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${encodeURIComponent(
-      compose()
-    )}`;
+    if (status === "sending") return;
+    // Bot tripped the honeypot: pretend success, send nothing.
+    if (hp) {
+      setStatus("sent");
+      return;
+    }
+    setStatus("sending");
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: f.name,
+          email: f.email, // Formsubmit sets reply-to from this field
+          "Thinking of coming": f.when,
+          "How long": f.length,
+          "How many": f.count,
+          message: f.message,
+          _subject: `Enquiry about a stay${f.name ? ` — ${f.name}` : ""}`,
+          _template: "table",
+          _captcha: "false",
+          _honey: hp,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      const ok = res.ok && (data?.success === "true" || data?.success === true);
+      setStatus(ok ? "sent" : "error");
+    } catch {
+      setStatus("error");
+    }
   };
 
   const whatsapp = () => {
@@ -57,16 +92,39 @@ export default function EnquireForm() {
     );
   };
 
+  if (status === "sent") {
+    return (
+      <div className="text-center py-8">
+        <p className="font-display italic text-se-text text-[1.9rem] leading-tight mb-3">
+          Thank you.
+        </p>
+        <p className="font-body font-light text-se-muted text-[0.95rem] leading-[1.8] max-w-sm mx-auto mb-7">
+          Your enquiry is on its way. Someone will read it and reply personally,
+          usually within a few days. If it is easier, you are always welcome to
+          message us on WhatsApp.
+        </p>
+        <button
+          type="button"
+          onClick={whatsapp}
+          className="inline-flex items-center justify-center gap-2 font-body font-medium text-[0.95rem] tracking-wide text-se-sage border border-se-sage/40 hover:bg-se-sage hover:text-white px-7 py-3 rounded-full transition-colors duration-300"
+        >
+          <MessageCircle size={17} strokeWidth={1.8} />
+          Message on WhatsApp
+        </button>
+      </div>
+    );
+  }
+
   return (
     <form onSubmit={submit} className="text-left space-y-5">
       <div className="grid sm:grid-cols-2 gap-5">
         <div>
           <label className={labelCls} htmlFor="en-name">Your name</label>
-          <input id="en-name" className={field} value={f.name} onChange={upd("name")} placeholder="Who you are" />
+          <input id="en-name" required className={field} value={f.name} onChange={upd("name")} placeholder="Who you are" />
         </div>
         <div>
           <label className={labelCls} htmlFor="en-email">Email</label>
-          <input id="en-email" type="email" className={field} value={f.email} onChange={upd("email")} placeholder="So we can reply" />
+          <input id="en-email" type="email" required className={field} value={f.email} onChange={upd("email")} placeholder="So we can reply" />
         </div>
       </div>
       <div className="grid sm:grid-cols-3 gap-5">
@@ -88,19 +146,37 @@ export default function EnquireForm() {
         <textarea
           id="en-message"
           rows={4}
+          required
           className={`${field} resize-none`}
           value={f.message}
           onChange={upd("message")}
           placeholder="What draws you here, and anything we should know: dietary needs, mobility, children, questions."
         />
       </div>
+
+      {/* Honeypot: kept off-screen, never seen or filled by a person */}
+      <div aria-hidden="true" className="absolute left-[-9999px] top-[-9999px] h-0 w-0 overflow-hidden">
+        <label>
+          Leave this field empty
+          <input
+            type="text"
+            name="_honey"
+            tabIndex={-1}
+            autoComplete="off"
+            value={hp}
+            onChange={(e) => setHp(e.target.value)}
+          />
+        </label>
+      </div>
+
       <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
         <button
           type="submit"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 font-body font-medium text-[0.95rem] tracking-wide text-white bg-se-accent hover:bg-se-accent-hover px-9 py-3.5 rounded-full transition-colors duration-300"
+          disabled={status === "sending"}
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 font-body font-medium text-[0.95rem] tracking-wide text-white bg-se-accent hover:bg-se-accent-hover px-9 py-3.5 rounded-full transition-colors duration-300 disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          Send your enquiry
-          <span className="text-white/80">→</span>
+          {status === "sending" ? "Sending…" : "Send your enquiry"}
+          {status !== "sending" && <span className="text-white/80">→</span>}
         </button>
         <button
           type="button"
@@ -111,8 +187,20 @@ export default function EnquireForm() {
           Message on WhatsApp
         </button>
       </div>
+
+      {status === "error" && (
+        <p className="font-body text-se-accent text-[0.85rem] leading-relaxed">
+          Something went wrong sending that. Please try once more, or write to us
+          directly at{" "}
+          <a href={`mailto:${EMAIL}`} className="underline underline-offset-2">{EMAIL}</a>{" "}
+          or on WhatsApp.
+        </p>
+      )}
+
       <p className="font-body text-se-muted text-[0.82rem] leading-relaxed">
-        The first opens your own email to <span className="text-se-text">{EMAIL}</span> with the details filled in; the second opens WhatsApp. Nothing is sent automatically, and someone replies personally, usually within a few days.
+        <span className="text-se-text">Send your enquiry</span> delivers it
+        straight to our inbox; WhatsApp opens a message instead. Either way,
+        someone reads it and replies personally, usually within a few days.
       </p>
     </form>
   );
