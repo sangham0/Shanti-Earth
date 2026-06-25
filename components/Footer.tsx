@@ -5,7 +5,8 @@ export default function Footer() {
     { label: "The work", href: "#work" },
     { label: "The people", href: "#hosts" },
     { label: "Stay", href: "#stay" },
-    { label: "Practical", href: "#practical" },
+    { label: "Rates", href: "#pricing" },
+    { label: "Brochure", href: "/brochure" },
     { label: "Write to us", href: "#enquire" },
   ];
 

@@ -39,7 +39,7 @@ const items = [
   },
   {
     label: "Pricing",
-    body: "By enquiry. Rates depend on the cottage or house, length of stay, season, and how you would like to take part.",
+    body: "Set out in full just below. In short: priced by the room and the length of stay, with the weekly rate easing the longer you settle in. Houses are by enquiry.",
   },
   {
     label: "A quiet home",

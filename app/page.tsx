@@ -17,6 +17,8 @@ import WorkSection from "@/components/sections/WorkSection";
 import HealingSection from "@/components/sections/HealingSection";
 import FitForSection from "@/components/sections/FitForSection";
 import PracticalSection from "@/components/sections/PracticalSection";
+import PricingSection from "@/components/sections/PricingSection";
+import BrochureBand from "@/components/BrochureBand";
 import CTASection from "@/components/sections/CTASection";
 import EnquireCTA from "@/components/EnquireCTA";
 import Footer from "@/components/Footer";
@@ -84,6 +86,10 @@ export default function Home() {
         <HealingSection />
         <FitForSection />
         <PracticalSection />
+        <PricingSection />
+
+        {/* Take it with you */}
+        <BrochureBand />
 
         {/* Enquire */}
         <CTASection />

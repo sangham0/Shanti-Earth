@@ -1,4 +1,4 @@
-/* Shanti Earth — print brochure (A4, ~41pp). Rendered to PDF via Playwright.
+/* Shanti Earth — print brochure (A4, ~42pp). Rendered to PDF via Playwright.
    A chaptered, magazine-style document built on the landing-page design system. */
 
 import type { Metadata } from "next";
@@ -270,7 +270,8 @@ export default function Brochure() {
             ["V", "The People", "23"],
             ["VI", "Staying", "28"],
             ["VII", "Practical Matters", "36"],
-            ["", "How to begin", "40"],
+            ["", "Rates", "40"],
+            ["", "How to begin", "41"],
           ].map(([num, title, pg]) => (
             <li key={title} className="flex items-baseline gap-4 py-[2.6mm] border-t border-se-border">
               <span className="font-display italic text-se-accent text-lg w-[10mm]">{num}</span>
@@ -1304,7 +1305,7 @@ export default function Brochure() {
             ["What is included", "Morning and evening practice, three daily meals, WiFi, the run of the land, a share in its work, and a guided walk into the wilderness."],
             ["What is extra", "Counselling with Michael, Brown's gas sessions, cooking your own in the houses, and farm products to take home."],
             ["Water & power", "Clean mountain stream water, good to drink, with filters in each house. Solar-leaning power, so we go gently with both."],
-            ["Pricing", "By enquiry. It depends on the cottage or house, the length of stay, the season, and how you would like to take part."],
+            ["Pricing", "Set out in full on the rates page overleaf. In short: priced by the room and the length of stay, the weekly rate easing the longer you settle in."],
             ["A quiet home", "No alcohol, drugs, or loud music. Children and pets may be possible with a conversation first, as this is a wilderness-edge place."],
           ].map(([label, body]) => (
             <div key={label} className="py-[3.2mm] border-t border-se-border">
@@ -1338,7 +1339,85 @@ export default function Brochure() {
         </div>
       </Frame>
 
-      {/* ═══════════════ 40 · HOW TO BEGIN ═══════════════ */}
+      {/* ═══════════════ 40 · RATES ═══════════════ */}
+      <Frame chapter="Practical Matters">
+        <Eyebrow className="text-se-muted mb-4">What a stay costs</Eyebrow>
+        <h2 className="font-display text-[2.9rem] leading-[1.04] mb-4">
+          Honest rates for <em>an unhurried stay.</em>
+        </h2>
+        <p className="font-body font-light text-se-muted text-[0.92rem] leading-[1.8] max-w-[158mm] mb-8">
+          Priced by the room and the length of your stay, never by the day. The
+          longer you settle in, the gentler the weekly rate becomes, because this
+          is a place that rewards staying long enough to slow down.
+        </p>
+
+        {/* Rate matrix — the two garden cottages */}
+        <div className="rounded-sm border border-se-border overflow-hidden">
+          <div className="grid grid-cols-[1.5fr_1fr_1fr_1fr_1fr] bg-se-bg-alt">
+            <div className="px-5 py-3" />
+            {["One week", "Two weeks", "Three weeks", "One month"].map((d) => (
+              <div key={d} className="px-3 py-3 text-center font-body text-[0.56rem] uppercase tracking-[0.1em] text-se-muted">
+                {d}
+              </div>
+            ))}
+          </div>
+          <div className="grid grid-cols-[1.5fr_1fr_1fr_1fr_1fr] border-t border-se-border items-center">
+            <div className="px-5 py-[5mm]">
+              <p className="font-display text-[1.35rem] text-se-text leading-none">Garden cottage</p>
+              <p className="font-body text-[0.55rem] uppercase tracking-[0.1em] text-se-accent mt-2">Love · Hope · Joy — for one</p>
+            </div>
+            {["35,000", "60,000", "80,000", "1,00,000"].map((p, i) => (
+              <div key={i} className="px-3 py-[5mm] text-center font-display text-[1.2rem] text-se-text">₹{p}</div>
+            ))}
+          </div>
+          <div className="grid grid-cols-[1.5fr_1fr_1fr_1fr_1fr] border-t border-se-border items-center bg-se-accent-subtle/40">
+            <div className="px-5 py-[5mm]">
+              <p className="font-display text-[1.35rem] text-se-text leading-none">Garden cottage</p>
+              <p className="font-body text-[0.55rem] uppercase tracking-[0.1em] text-se-accent mt-2">Love · Hope · Joy — shared by two</p>
+            </div>
+            {["50,000", "90,000", "1,20,000", "1,50,000"].map((p, i) => (
+              <div key={i} className="px-3 py-[5mm] text-center font-display text-[1.2rem] text-se-text">₹{p}</div>
+            ))}
+          </div>
+        </div>
+        <p className="font-body font-light italic text-se-muted text-[0.78rem] mt-2.5 ml-1">
+          Shared by two works out to about ₹25,000 each to begin, easing to ₹18,750 each by the month.
+        </p>
+
+        {/* Tent + houses */}
+        <div className="grid grid-cols-2 gap-4 mt-6">
+          <div className="rounded-sm border border-se-border p-5 flex items-center justify-between">
+            <div>
+              <p className="font-display text-[1.35rem] text-se-text leading-none">Forest tent</p>
+              <p className="font-body text-[0.55rem] uppercase tracking-[0.1em] text-se-accent mt-2">For one · under thatch</p>
+            </div>
+            <div className="text-right">
+              <p className="font-display text-[1.6rem] text-se-accent leading-none">₹21,000</p>
+              <p className="font-body text-[0.54rem] uppercase tracking-[0.09em] text-se-muted mt-1.5">a week · flat, any length</p>
+            </div>
+          </div>
+          <div className="rounded-sm border border-dashed border-se-border p-5 bg-se-bg-alt/50">
+            <p className="font-display italic text-[1.2rem] text-se-text leading-tight mb-1.5">Shanti &amp; Sujata</p>
+            <p className="font-body font-light text-se-muted text-[0.76rem] leading-[1.6]">
+              The two earth-built houses, each sleeping up to four with a kitchen
+              of its own, are offered to small groups by enquiry, as and when they
+              are free.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-auto pt-6 border-t border-se-border">
+          <p className="font-body font-light text-se-muted text-[0.8rem] leading-[1.7] max-w-[170mm]">
+            All rates in Indian rupees. Every stay includes morning and evening
+            practice, three vegetarian meals a day, WiFi, the run of the land and
+            a share in its work, and a guided walk into the surrounding
+            wilderness. Counselling with Michael, Brown's gas sessions, and farm
+            produce to carry home are charged separately.
+          </p>
+        </div>
+      </Frame>
+
+      {/* ═══════════════ 41 · HOW TO BEGIN ═══════════════ */}
       <Frame chapter="Practical Matters">
         <div className="grid grid-cols-2 gap-10 flex-1 items-center">
           <div className="relative h-full rounded-sm overflow-hidden">
@@ -1372,7 +1451,7 @@ export default function Brochure() {
         </div>
       </Frame>
 
-      {/* ═══════════════ 41 · BACK COVER ═══════════════ */}
+      {/* ═══════════════ 42 · BACK COVER ═══════════════ */}
       <section className="page bg-se-dark text-white flex flex-col items-center justify-center text-center">
         <Img src="/images/mood-sunset.jpg" alt="The sun setting in gold over the hills" className="opacity-90" />
         <div className="absolute inset-0 bg-[#1A1B1F]/45" />
