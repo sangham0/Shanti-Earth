@@ -18,7 +18,7 @@ const guides = [
     image: "/images/host-nikhita.jpg",
     objectPos: "object-center",
     alt: "Nikhita smiling in the kitchen at Shanti Earth",
-    bio: "Nikhita is a chef and caterer by trade, and one of the people who keeps daily life here running. She has a real love of feeding people well. In her hands the kitchen becomes somewhere you want to linger, and the food carries the flavour of the place it came from. If you want to learn your way around a pot, she is glad of the company.",
+    bio: "Nikhita Leela is the heart of the Shanti Earth kitchen and our unofficial Chief Officer of Good Vibes. She lovingly nourishes the community with wholesome, seasonal meals while creating a warm, welcoming atmosphere that makes every guest feel at home. Whether she's preparing food, sharing a smile, or making sure everyone is cared for, Nikhita brings the quiet magic of hospitality to daily life at Shanti Earth.",
   },
   {
     name: "Rani Akka",

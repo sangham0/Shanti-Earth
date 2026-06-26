@@ -929,7 +929,7 @@ export default function Brochure() {
         </h2>
         <div className="grid grid-cols-2 gap-10 flex-1">
           {[
-            ["/images/host-nikhita.jpg", "Nikhita Leela", "Kitchen · Nourishment · Hospitality", "Nikhita is a chef and caterer by trade, and one of the people who keeps daily life here running. She has a real love of feeding people well. In her hands the kitchen becomes somewhere you want to linger, and the food carries the flavour of the place it came from."],
+            ["/images/host-nikhita.jpg", "Nikhita Leela", "Kitchen · Nourishment · Hospitality", "Nikhita Leela is the heart of the Shanti Earth kitchen and our unofficial Chief Officer of Good Vibes. She lovingly nourishes the community with wholesome, seasonal meals while creating a warm, welcoming atmosphere that makes every guest feel at home. Whether she's preparing food, sharing a smile, or making sure everyone is cared for, Nikhita brings the quiet magic of hospitality to daily life at Shanti Earth."],
             ["/images/host-rani-akka.jpg", "Rani Akka", "Traditional South Indian cooking", "Akka means elder sister. She has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking came not from any school but from a lifetime of doing it, with local ingredients and the old methods. Her dosai and idli are quietly something to look forward to."],
           ].map(([img, name, role, bio]) => (
             <div key={name} className="flex flex-col">
