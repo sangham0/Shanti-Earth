@@ -675,12 +675,12 @@ export default function Brochure() {
               </p>
             </div>
           </div>
-          <div className="grid grid-rows-[1.4fr_1fr] gap-3 h-full">
+          <div className="grid grid-rows-[1.6fr_1fr] gap-3 h-full">
             <div className="relative rounded-sm overflow-hidden">
-              <Img src="/images/practice-hall-open.jpg" alt="Mountain peaks framed through the wide windows of the yoga hall" />
+              <Img src="/images/practice-hall-portrait.jpg" alt="The yoga hall, mountains rising through its tall arched windows" className="object-[50%_45%]" />
             </div>
             <div className="relative rounded-sm overflow-hidden">
-              <Img src="/images/practice-hall-view.jpg" alt="The yoga hall opening onto the misty hills" />
+              <Img src="/images/practice-hall-open.jpg" alt="Mountain peaks framed through the wide windows of the yoga hall" />
             </div>
           </div>
         </div>
@@ -930,7 +930,7 @@ export default function Brochure() {
         <div className="grid grid-cols-2 gap-10 flex-1">
           {[
             ["/images/host-nikhita.jpg", "Nikhita Leela", "Kitchen · Nourishment · Hospitality", "Nikhita Leela is the heart of the Shanti Earth kitchen and our unofficial Chief Officer of Good Vibes. She lovingly nourishes the community with wholesome, seasonal meals while creating a warm, welcoming atmosphere that makes every guest feel at home. Whether she's preparing food, sharing a smile, or making sure everyone is cared for, Nikhita brings the quiet magic of hospitality to daily life at Shanti Earth."],
-            ["/images/host-rani-akka.jpg", "Rani Akka", "Traditional South Indian cooking", "Akka means elder sister. She has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking came not from any school but from a lifetime of doing it, with local ingredients and the old methods. Her dosai and idli are quietly something to look forward to."],
+            ["/images/host-rani-akka.jpg", "Rani Akka", "Traditional South Indian cooking", "Akka means elder sister, and for many who pass through Shanti Earth, that is exactly who Rani Akka becomes. She has been part of this place almost since its beginning, carrying the rhythms, recipes, and the wisdom of a lifetime spent cooking with local ingredients and traditional methods. Her dosai and idli have become favourites, but what people remember most is the care with which everything is prepared. Spend an afternoon beside her in the kitchen, and you will come away with more than a recipe."],
           ].map(([img, name, role, bio]) => (
             <div key={name} className="flex flex-col">
               <div className="relative h-[88mm] rounded-sm overflow-hidden mb-4">
@@ -959,8 +959,8 @@ export default function Brochure() {
         </p>
         <div className="grid grid-cols-4 grid-rows-2 gap-3 flex-1">
           <div className="relative col-span-2 row-span-2 rounded-sm overflow-hidden">
-            <Img src="/images/life-gathering.jpg" alt="People gathered together in the evening" className="object-[35%_50%]" />
-            <Caption>Evenings gather of their own accord</Caption>
+            <Img src="/images/life-group.jpg" alt="The whole household gathered outside the house" className="object-[50%_40%]" />
+            <Caption>The household, one afternoon</Caption>
           </div>
           <div className="relative rounded-sm overflow-hidden">
             <Img src="/images/life-puppy.jpg" alt="A farm puppy" />

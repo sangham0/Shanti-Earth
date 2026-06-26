@@ -27,7 +27,7 @@ const guides = [
     image: "/images/host-rani-akka.jpg",
     objectPos: "object-[50%_28%]",
     alt: "Rani Akka in a bright saree, carrying a plate of food by the kitchen door",
-    bio: "Akka means elder sister. Rani Akka has been part of Shanti Earth almost from the beginning, longer than nearly anyone but Vinay. Her cooking did not come from any school. It came from a lifetime of doing it, with local ingredients and the old methods, and it shows. Her dosai and idli are quietly something to look forward to. Spend an afternoon in the kitchen with her and you will leave knowing something you cannot quite put into words.",
+    bio: "Akka means elder sister, and for many who pass through Shanti Earth, that is exactly who Rani Akka becomes. She has been part of this place almost since its beginning, carrying the rhythms, recipes, and the wisdom of a lifetime spent cooking with local ingredients and traditional methods. Her dosai and idli have become favourites among guests, but what people remember most is the care with which everything is prepared. Spend an afternoon beside her in the kitchen, and you will come away with more than a recipe.",
   },
 ];
 
@@ -162,10 +162,10 @@ export default function HostsSection() {
             </div>
             <div className="grid grid-cols-3 grid-rows-2 gap-3 h-[280px] sm:h-[320px]">
               <div className="relative col-span-2 row-span-2 rounded-sm overflow-hidden">
-                <LightboxImage src="/images/life-gathering.jpg" alt="People gathered together in the evening" className="object-cover" style={{ objectPosition: "35% 50%" }} />
+                <LightboxImage src="/images/life-meal-together.jpg" alt="Guests and household sharing a meal together on the floor" className="object-cover" style={{ objectPosition: "50% 55%" }} />
               </div>
               <div className="relative rounded-sm overflow-hidden">
-                <LightboxImage src="/images/life-hike.jpg" alt="Walking the hills together" className="object-cover" hint={false} />
+                <LightboxImage src="/images/life-group.jpg" alt="The whole household gathered outside the house" className="object-cover" style={{ objectPosition: "50% 38%" }} hint={false} />
               </div>
               <div className="relative rounded-sm overflow-hidden">
                 <LightboxImage src="/images/life-cats.jpg" alt="The farm cats, entirely at home" className="object-cover" hint={false} />

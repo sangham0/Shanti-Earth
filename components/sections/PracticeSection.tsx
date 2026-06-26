@@ -56,18 +56,18 @@ export default function PracticeSection() {
           {/* Images */}
           <Reveal delay={0.1} className="order-first lg:order-last">
             <div className="space-y-3">
-              <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
+              <div className="relative aspect-[3/4] rounded-sm overflow-hidden">
                 <LightboxImage
-                  src="/images/practice-hall-open.jpg"
-                  alt="Mountain peaks framed through the wide windows of the yoga hall at Shanti Earth"
-                  className="object-cover"
+                  src="/images/practice-hall-portrait.jpg"
+                  alt="The light-filled yoga hall at Shanti Earth, mountains rising through its tall arched windows"
+                  className="object-cover object-[50%_45%]"
                 />
               </div>
-              <div className="relative aspect-[16/9] rounded-sm overflow-hidden hidden sm:block">
+              <div className="relative aspect-[4/3] rounded-sm overflow-hidden hidden sm:block">
                 <LightboxImage
-                  src="/images/practice-hall-view.jpg"
-                  alt="The yoga hall opening onto the misty hills beyond"
-                  className="object-cover object-[50%_60%]"
+                  src="/images/practice-hall-open.jpg"
+                  alt="Mountain peaks framed through the wide windows of the yoga hall"
+                  className="object-cover"
                 />
               </div>
             </div>
