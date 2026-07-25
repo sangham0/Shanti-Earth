@@ -4,6 +4,7 @@ import { Check, Minus } from "lucide-react";
 const forYou = [
   "You want to stay for weeks or months, not pass through for a weekend",
   "You are drawn to practice, ecology, land, food, and community",
+  "You are content to hold your own practice on the days nobody is leading one",
   "You can enjoy simple rooms without needing resort comfort",
   "You want WiFi and work time, but not a city lifestyle in disguise",
   "You are curious about permaculture, agroforestry, mushrooms, and soil",

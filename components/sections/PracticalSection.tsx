@@ -30,12 +30,16 @@ const items = [
     body: "Clean mountain stream water, good to drink, with filters in each house. Solar-leaning power, so we go gently with both.",
   },
   {
+    label: "Practice & classes",
+    body: "The hall is open morning and evening, at 7:30 and 5:30. When a yoga teacher is in residence those hours are taught and guided; when none is, they are for self-practice, or for a walk in the hills if you would rather. Michael is here part of the year. Ask what is likely for your dates and we will be straight with you.",
+  },
+  {
     label: "What is included",
-    body: "Morning and evening practice, three daily meals, WiFi, the run of the land and a share in its work, and a guided walk into the surrounding wilderness.",
+    body: "The practice hall at both ends of the day, three daily meals, WiFi, the run of the land and a share in its work, and a guided walk into the surrounding wilderness.",
   },
   {
     label: "What is extra",
-    body: "Counselling with Michael, Brown's gas sessions with Vinay, cooking your own in the houses, and farm products to take home: mushroom capsules, calendula salve, neem capsules, jams, podis, and pickles.",
+    body: "Counselling with Michael when he is in residence, Brown's gas sessions with Vinay, cooking your own in the houses, and farm products to take home: mushroom capsules, calendula salve, neem capsules, jams, podis, and pickles.",
   },
   {
     label: "Pricing",

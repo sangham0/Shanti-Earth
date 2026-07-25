@@ -13,7 +13,7 @@ const moments = [
     icon: Sun,
     time: "7:30 – 9:00",
     title: "Morning practice",
-    body: "Yoga, pranayama, and meditation with Michael. Classical foundations, gently held. No performance, no playlist, no need to be good at anything.",
+    body: "The hall is open, the mats are out, and the hills are in the windows. Yoga, pranayama, meditation, or simply sitting, kept in your own time. When a teacher is in residence the hour is guided instead. No performance, no playlist, no need to be good at anything.",
   },
   {
     icon: Users,
@@ -49,7 +49,7 @@ const moments = [
     icon: Wind,
     time: "5:30",
     title: "Evening practice",
-    body: "Meditation, breathwork, contemplative movement, or quiet sitting. The day turns inward.",
+    body: "The hall opens again as the light goes. Meditation, breathwork, contemplative movement, quiet sitting, or a gentle walk out along the ridge instead. Either way, the day turns inward.",
   },
   {
     icon: Utensils,
@@ -136,6 +136,27 @@ export default function DaySection() {
                 </Reveal>
               );
             })}
+
+            {/* The practice hours hold; who leads them does not always. */}
+            <Reveal delay={0.2}>
+              <div className="mt-4 border-t border-se-border pt-7">
+                <p className="font-body text-[0.65rem] font-medium uppercase tracking-[0.18em] text-se-accent mb-3">
+                  About the practice hours
+                </p>
+                <p className="font-body font-light text-se-muted text-[0.94rem] leading-[1.8]">
+                  <span className="text-se-text">
+                    The hall is open at both ends of the day, and those times hold
+                    whether or not anyone is leading.
+                  </span>{" "}
+                  When a yoga teacher is in residence they become guided classes.
+                  When none is, they are yours to keep: self-practice in the hall,
+                  or a gentle walk out into the hills, which the hills will repay.
+                  Michael, who shaped the practice here, is at Shanti Earth for
+                  part of the year rather than all of it. Ask us what is likely
+                  for your dates and we will tell you honestly.
+                </p>
+              </div>
+            </Reveal>
           </div>
         </div>
       </div>

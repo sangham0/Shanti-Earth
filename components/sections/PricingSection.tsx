@@ -140,11 +140,13 @@ export default function PricingSection() {
 
         <Reveal delay={0.08}>
           <p className="mt-8 font-body font-light text-se-muted text-[0.85rem] leading-[1.8] max-w-3xl">
-            All rates in Indian rupees. Every stay includes morning and evening
-            practice, three vegetarian meals a day, WiFi, the run of the land and
-            a share in its work, and a guided walk into the surrounding
-            wilderness. Counselling with Michael, Brown's gas sessions, and farm
-            produce to carry home are charged separately.
+            All rates in Indian rupees. Every stay includes the practice hall at
+            both ends of the day, three vegetarian meals a day, WiFi, the run of
+            the land and a share in its work, and a guided walk into the
+            surrounding wilderness. Whether those practice hours are guided
+            depends on a teacher being in residence. Counselling with Michael
+            when he is here, Brown's gas sessions, and farm produce to carry
+            home are charged separately.
           </p>
         </Reveal>
 

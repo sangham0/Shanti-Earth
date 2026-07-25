@@ -606,7 +606,7 @@ export default function Brochure() {
         num="III"
         kicker="Chapter three"
         title="The Days"
-        intro="A shape, not a timetable. Practice at either end, good food, and a long, unhurried middle that is yours."
+        intro="A shape, not a timetable. Quiet hours at either end, good food, and a long, unhurried middle that is yours."
         image="/images/land-ridges.jpg"
         pos="object-[50%_60%]"
       />
@@ -627,13 +627,13 @@ export default function Brochure() {
           <div className="space-y-[2.6mm]">
             {[
               ["Before light", "Mist in the valley, the forest waking. A terrace, a shawl, and the sound of the hills beginning the day."],
-              ["7:30 – 9:00", "Yoga, pranayama, and meditation with Michael. No need to be good at anything."],
+              ["7:30 – 9:00", "The hall is open for practice. Self-guided most of the year, taught when a teacher is in residence."],
               ["9:00 – 9:30", "A short community check-in: a little about the day ahead, and a quiet moment for reflection or to share."],
               ["10:00", "Breakfast is served. South Indian, warm, simple, and seasonal, with tea and coffee on the house."],
               ["The long middle", "Your own hours. Work, write, rest, walk, or simply be quiet. WiFi is available."],
               ["1:30 – 2:30", "Lunch, together at the table. Warm, simple, and seasonal, drawn from the farm."],
               ["Afternoon", "The land. Planting, foraging, mushrooms, cooking, building, learning, as the day calls for it."],
-              ["5:30", "Evening practice. Meditation, breathwork, the day turning inward."],
+              ["5:30", "The hall opens again. Sit, breathe, or take a gentle walk as the light goes."],
               ["Dinner", "Light, warm, and shared, before the dark comes down over the hills."],
               ["After dark", "Cottage lights, the forest close, stars when the mist allows. The conversations that matter."],
             ].map(([t, b]) => (
@@ -648,7 +648,7 @@ export default function Brochure() {
 
       {/* ═══════════════ 17 · PRACTICE ═══════════════ */}
       <Frame chapter="The Days">
-        <div className="grid grid-cols-2 gap-10 flex-1 items-center">
+        <div className="grid grid-cols-2 gap-10 flex-1 items-start">
           <div>
             <Eyebrow className="text-se-muted mb-4">Practice</Eyebrow>
             <h2 className="font-display text-[2.7rem] leading-[1.07] mb-7">
@@ -656,11 +656,16 @@ export default function Brochure() {
             </h2>
             <div className="space-y-4 font-body font-light text-se-muted text-[0.92rem] leading-[1.85]">
               <p>
-                The day opens with practice and closes with it. Mornings are
-                guided by Michael and draw on yoga, pranayama, and meditation in
-                a light-filled hall that looks straight out over the hills. The
-                approach is simple and inward, less about how the body looks and
-                more about how it feels to inhabit one with steadiness and
+                The day opens with practice and closes with it. The hall is
+                unlocked at 7:30 and again at 5:30, a light-filled room that
+                looks straight out over the hills, and those hours are held
+                whether or not there is anyone at the front of it.
+              </p>
+              <p>
+                Much of the year the practice is your own: yoga, pranayama,
+                meditation, a slow stretch, a quiet sit. The approach this place
+                was built on is simple and inward, less about how the body looks
+                and more about how it feels to inhabit one with steadiness and
                 breath.
               </p>
               <p className="font-display italic text-se-text text-lg">
@@ -669,18 +674,40 @@ export default function Brochure() {
               </p>
               <p>
                 Evenings are quieter: meditation, breathwork, contemplative
-                movement, or simply sitting while the day settles. For those
-                moving through a tender stretch of life, Michael also offers
-                individual sessions, gently held and charged separately.
+                movement, or simply sitting while the day settles. And if
+                practice is not what you need, take the path down through the
+                trees instead. A gentle walk as the valley cools is its own kind
+                of practice, and the hills repay the attention.
               </p>
             </div>
           </div>
-          <div className="grid grid-rows-[1.6fr_1fr] gap-3 h-full">
-            <div className="relative rounded-sm overflow-hidden">
+          <div className="flex flex-col gap-4 h-full">
+            <div className="relative rounded-sm overflow-hidden h-[122mm] flex-none">
               <Img src="/images/practice-hall-portrait.jpg" alt="The yoga hall, mountains rising through its tall arched windows" className="object-[50%_45%]" />
             </div>
-            <div className="relative rounded-sm overflow-hidden">
-              <Img src="/images/practice-hall-open.jpg" alt="Mountain peaks framed through the wide windows of the yoga hall" />
+            {/* Said plainly: the hours are fixed, the teaching is not. */}
+            <div className="rounded-sm border border-se-border bg-se-bg-alt/60 p-6">
+              <Eyebrow className="text-se-accent mb-3">
+                Guided, or your own
+              </Eyebrow>
+              <div className="space-y-3 font-body font-light text-se-muted text-[0.82rem] leading-[1.7]">
+                <p>
+                  When a yoga teacher is in residence, the morning and evening
+                  hours become guided classes. It happens, and it is a gift when
+                  it does, but it is a season rather than a promise.
+                </p>
+                <p>
+                  The rest of the time the hall is simply open, and we would
+                  recommend self-guided practice, or trading the hour for a
+                  gentle walk through the forest and the terraces.
+                </p>
+                <p className="text-se-text">
+                  Michael, who shaped the practice here, is at Shanti Earth for
+                  part of the year rather than all of it, and offers his
+                  one-to-one sessions when he is in residence. Tell us your
+                  dates and we will tell you honestly what to expect.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -903,13 +930,19 @@ export default function Brochure() {
               India, in retreat and in study.
             </p>
             <p>
-              Here he leads the morning yoga and pranayama, the evening
-              meditation, and quiet one-to-one conversations for those who want
-              them. He is steady company for anyone in a tender stretch of life,
-              and clear that his job is not to hand over answers, only to help you
-              ask better questions.
+              He shaped the morning and evening practice that still gives the day
+              its shape here. When he is in residence he leads the hall and holds
+              quiet one-to-one conversations for those who want them. He is steady
+              company for anyone in a tender stretch of life, and clear that his
+              job is not to hand over answers, only to help you ask better
+              questions.
             </p>
             <p className="text-se-text">
+              He is at Shanti Earth for part of the year rather than all of it, so
+              do ask before you count on finding him. When the hall is unled, the
+              same hours stay open for your own practice.
+            </p>
+            <p>
               His one-to-one work is offered as wellness counselling. It is not a
               replacement for therapy or medical care, and it is charged
               separately from a stay.
@@ -1219,6 +1252,7 @@ export default function Brochure() {
               {[
                 "You want to stay for weeks or months, not a weekend",
                 "You are drawn to practice, ecology, land, food, and community",
+                "You can hold your own practice when nobody is leading one",
                 "You can enjoy simple rooms without resort comfort",
                 "You want WiFi and work time, not a city life in disguise",
                 "You are curious about permaculture, mushrooms, and soil",
@@ -1302,8 +1336,9 @@ export default function Brochure() {
             ["Length of stay", "Two weeks or more is preferred, long enough for the rhythm to do its quiet work. Longer is often better."],
             ["Accommodation", "Two earth-built houses with their own kitchens, three garden cottages, and a few tents. Capacity is around fifteen, usually kept smaller."],
             ["Meals", "Three vegetarian South Indian meals a day, village-style and seasonal, shared at the communal table. Tea and coffee on the house at breakfast."],
-            ["What is included", "Morning and evening practice, three daily meals, WiFi, the run of the land, a share in its work, and a guided walk into the wilderness."],
-            ["What is extra", "Counselling with Michael, Brown's gas sessions, cooking your own in the houses, and farm products to take home."],
+            ["What is included", "The practice hall at both ends of the day, three daily meals, WiFi, the run of the land, a share in its work, and a guided walk into the wilderness."],
+            ["Practice & classes", "The hall is open at 7:30 and 5:30. Guided when a yoga teacher is in residence, otherwise for self-practice, or a walk if you would rather. Michael is here part of the year."],
+            ["What is extra", "Counselling with Michael when he is in residence, Brown's gas sessions, cooking your own in the houses, and farm products to take home."],
             ["Water & power", "Clean mountain stream water, good to drink, with filters in each house. Solar-leaning power, so we go gently with both."],
             ["Pricing", "Set out in full on the rates page overleaf. In short: priced by the room and the length of stay, the weekly rate easing the longer you settle in."],
             ["A quiet home", "No alcohol, drugs, or loud music. Children and pets may be possible with a conversation first, as this is a wilderness-edge place."],
@@ -1322,7 +1357,8 @@ export default function Brochure() {
         <h2 className="font-display text-[2.9rem] leading-[1.04] mb-6">Answered plainly.</h2>
         <div className="grid grid-cols-2 gap-x-12 gap-y-5 flex-1 content-start">
           {[
-            ["Do I need to be experienced?", "No. Mornings are guided and suit complete beginners as much as long-time practitioners. You only need to arrive willing."],
+            ["Are the practice hours guided?", "Sometimes. When a yoga teacher is in residence, the morning and evening hours are taught. When none is, the hall stays open for self-practice, and a walk in the hills is an equally good use of the time. Michael is here part of the year. Ask what is likely for your dates."],
+            ["Do I need to be experienced?", "No. The hall suits complete beginners as much as long-time practitioners, and nobody is watching. You only need to arrive willing."],
             ["Is the food only vegetarian?", "Yes, South Indian and vegetarian. Tell us about allergies or needs in advance and we will be honest about what we can do."],
             ["Can I cook for myself?", "The two houses each have a kitchen, and there is a simple camping kitchen for everyone else. Most meals, though, are shared together at the table."],
             ["Is there WiFi for work?", "Yes, and the middle of the day is free for it. It is the mountains, though, so heavy video work can be unreliable."],
@@ -1408,11 +1444,13 @@ export default function Brochure() {
 
         <div className="mt-auto pt-6 border-t border-se-border">
           <p className="font-body font-light text-se-muted text-[0.8rem] leading-[1.7] max-w-[170mm]">
-            All rates in Indian rupees. Every stay includes morning and evening
-            practice, three vegetarian meals a day, WiFi, the run of the land and
-            a share in its work, and a guided walk into the surrounding
-            wilderness. Counselling with Michael, Brown's gas sessions, and farm
-            produce to carry home are charged separately.
+            All rates in Indian rupees. Every stay includes the practice hall at
+            both ends of the day, three vegetarian meals a day, WiFi, the run of
+            the land and a share in its work, and a guided walk into the
+            surrounding wilderness. Whether those hours are guided depends on a
+            teacher being in residence. Counselling with Michael when he is here,
+            Brown's gas sessions, and farm produce to carry home are charged
+            separately.
           </p>
         </div>
       </Frame>

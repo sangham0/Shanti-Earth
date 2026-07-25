@@ -5,11 +5,11 @@ const guides = [
   {
     name: "Michael",
     note: "Swami Ramarishi",
-    role: "Yoga · Pranayama · Meditation · Counselling",
+    role: "Yoga · Pranayama · Meditation · Counselling · Here part of the year",
     image: "/images/michael-portrait.jpg",
     objectPos: "object-[50%_22%]",
     alt: "Michael seated in meditation by the arched windows of the hall",
-    bio: "Michael came to this work from South Africa, by way of psychology, long practice, and a good deal of time spent in silence. He has held space for others for more than twelve years, much of it trained in India, in retreat and in study. Here he leads the morning yoga and pranayama, the evening meditation, and quiet one-to-one conversations for those who want them. He is steady company for anyone moving through a tender stretch of life, and clear that his job is not to hand over answers, only to help you ask better questions.",
+    bio: "Michael came to this work from South Africa, by way of psychology, long practice, and a good deal of time spent in silence. He has held space for others for more than twelve years, much of it trained in India, in retreat and in study. He shaped the morning and evening practice that still gives the day its shape here, and when he is in residence he leads the hall and holds quiet one-to-one conversations for those who want them. He is at Shanti Earth for part of the year rather than all of it, so do ask before you count on finding him. He is steady company for anyone moving through a tender stretch of life, and clear that his job is not to hand over answers, only to help you ask better questions.",
   },
   {
     name: "Nikhita Leela",

@@ -15,7 +15,7 @@ export default function PracticeSection() {
               <h2 className="font-display font-semibold text-[2.4rem] sm:text-[3rem] leading-[1.12] text-se-text mb-9">
                 Morning and evening.
                 <br />
-                <em>Something to return to.</em>
+                <em>Kept in your own hands.</em>
               </h2>
             </Reveal>
 
@@ -23,31 +23,46 @@ export default function PracticeSection() {
               <div className="space-y-5 font-body font-light text-se-muted text-[1.02rem] leading-[1.85]">
                 <p>
                   The day at Shanti Earth opens with practice and closes with
-                  it.
+                  it. The hall is open at 7:30 and again at 5:30, and those
+                  hours are held whether or not there is anyone at the front of
+                  the room.
                 </p>
                 <p>
-                  Morning sessions are guided by Michael and draw from yoga,
-                  pranayama, and meditation traditions. The approach is simple
-                  and inward. Less about what the body looks like, more about
-                  what it feels like to inhabit one with steadiness, attention,
-                  and breath.
+                  Much of the year, the practice is your own. The space, the
+                  mats, and that long view over the hills are simply there:
+                  yoga, pranayama, meditation, a slow stretch, a quiet sit. The
+                  approach this place was built on is simple and inward. Less
+                  about what the body looks like, more about what it feels like
+                  to inhabit one with steadiness, attention, and breath.
+                </p>
+                <p>
+                  When a yoga teacher is in residence, those same hours become
+                  guided classes drawing on classical yoga, pranayama, and
+                  meditation. It happens, and it is lovely when it does, but we
+                  would rather say plainly that it is a season and not a
+                  promise. Come for the place, and let the teaching be a bonus.
                 </p>
                 <p className="text-se-text font-normal">
                   You do not need to arrive flexible, advanced, spiritual, or
-                  impressive. You only need to arrive honestly.
+                  impressive. You do not even need a practice. Plenty of guests
+                  spend those two hours walking instead, out along the ridge and
+                  into the forest, and come back having done something just as
+                  good for them.
                 </p>
                 <p>
-                  Evening practice is quieter. Some days it is meditation. Some
-                  days breathwork. Some days contemplative movement. Some days
-                  the invitation is simply to sit, listen, and let the day
-                  settle.
+                  Evening is quieter still. Some sit. Some breathe. Some move
+                  slowly. Some take the path down through the trees while the
+                  valley cools and the light turns amber, which is its own kind
+                  of practice.
                 </p>
                 <p>
-                  For those moving through transition, grief, burnout,
-                  integration, or inquiry, Michael also offers individual
-                  wellness counselling sessions, charged separately. They are
-                  not a replacement for therapy or medical care, but they can
-                  hold a grounded space for honest reflection.
+                  Michael, who shaped the practice here, is at Shanti Earth for
+                  part of the year rather than all of it. When he is in
+                  residence he leads the hall, and offers individual wellness
+                  counselling sessions for those moving through transition,
+                  grief, burnout, integration, or inquiry, charged separately.
+                  They are not a replacement for therapy or medical care, but
+                  they can hold a grounded space for honest reflection.
                 </p>
               </div>
             </Reveal>
