@@ -1402,7 +1402,7 @@ export default function Brochure() {
               <p className="font-display text-[1.35rem] text-se-text leading-none">Garden cottage</p>
               <p className="font-body text-[0.55rem] uppercase tracking-[0.1em] text-se-accent mt-2">Love · Hope · Joy — for one</p>
             </div>
-            {["35,000", "60,000", "80,000", "1,00,000"].map((p, i) => (
+            {["25,000", "50,000", "70,000", "80,000"].map((p, i) => (
               <div key={i} className="px-3 py-[5mm] text-center font-display text-[1.2rem] text-se-text">₹{p}</div>
             ))}
           </div>
@@ -1417,7 +1417,7 @@ export default function Brochure() {
           </div>
         </div>
         <p className="font-body font-light italic text-se-muted text-[0.78rem] mt-2.5 ml-1">
-          Shared by two works out to about ₹25,000 each to begin, easing to ₹18,750 each by the month.
+          Shared by two is the price for both of you together: about ₹25,000 each to begin, easing to ₹18,750 each by the month.
         </p>
 
         {/* Tent + houses */}

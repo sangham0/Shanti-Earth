@@ -6,15 +6,15 @@ const cottages = [
   {
     name: "Garden cottage",
     sub: "Love · Hope · Joy — for one",
-    prices: ["35,000", "60,000", "80,000", "1,00,000"],
-    note: "₹35,000 the first week, easing to ₹25,000 a week by the month.",
+    prices: ["25,000", "50,000", "70,000", "80,000"],
+    note: "₹25,000 the first week, easing to ₹20,000 a week by the month.",
     feature: false,
   },
   {
     name: "Garden cottage",
     sub: "Love · Hope · Joy — shared by two",
     prices: ["50,000", "90,000", "1,20,000", "1,50,000"],
-    note: "Around ₹25,000 each to begin, falling to ₹18,750 each by the month.",
+    note: "One cottage, both of you: around ₹25,000 each to begin, falling to ₹18,750 each by the month.",
     feature: true,
   },
 ];
@@ -65,7 +65,7 @@ export default function PricingSection() {
               >
                 {t.feature && (
                   <span className="absolute -top-2.5 left-6 md:left-8 bg-se-accent text-white font-body text-[0.55rem] uppercase tracking-[0.16em] px-3 py-1 rounded-full">
-                    Best value, per person
+                    Best value · price for two
                   </span>
                 )}
                 <div className="grid md:grid-cols-[1fr_auto] gap-6 md:gap-10 md:items-center">
