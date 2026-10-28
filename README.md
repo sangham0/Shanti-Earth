@@ -33,7 +33,17 @@ npm start
 ## Routes
 
 - `/` — the landing page
-- `/brochure` — a print-styled A4 advertisement (rendered to PDF for offline sharing)
+- `/perma-stay` — the same landing page, at its public address on shanti.earth (`/perma-retreat` redirects here)
+- `/brochure` — the downloadable A4 brochure (`public/brochure.pdf`); the HTML it is rendered from lives at `/brochure/print`
+
+## Domains
+
+`shanti.earth` is shared with the main Shanti Farms site, which is built on Zoho Sites and stays there:
+
+- `www.shanti.earth` — Zoho Sites (a CNAME to Zoho). Do not point it at Vercel or add it to this Vercel project: that would replace the Shanti Farms site.
+- `shanti.earth` — this Vercel project. It serves `/perma-stay`, `/brochure` and their assets, and forwards every other path to the same path on `www.shanti.earth` (`redirects()` in `next.config.ts`).
+- DNS is managed at BigRock. Email runs on Google Workspace via the MX records; leave those untouched.
+- To undo or change any of this, push a new commit. Never point `shanti.earth` back at BigRock's domain forwarding: it has no HTTPS, and browsers that have seen Vercel's HSTS header will refuse to load it. Never use Instant Rollback to a deployment older than this routing.
 
 ## Deploy
 
